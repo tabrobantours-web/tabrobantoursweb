@@ -1231,3 +1231,16 @@
     height:350px !important;
   }
 }
+
+
+/* Crisp, font-independent arrows across mobile and desktop. */
+.tb-arrow-icon{display:inline-block;width:1.12em;height:1.12em;vertical-align:-.19em;flex:none;pointer-events:none;color:inherit;overflow:visible}
+.button:has(> .tb-arrow-icon){gap:.55em}
+.button>.tb-arrow-icon,.text-cta>.tb-arrow-icon,.tb-active-cta>.tb-arrow-icon{width:16px;height:16px;vertical-align:middle}
+.whatsapp-float b>.tb-arrow-icon,.tb-carousel-controls .tb-arrow-icon,.tb-guest-arrow>.tb-arrow-icon,.tb-choice-chevron>.tb-arrow-icon{display:block;width:20px;height:20px;vertical-align:middle}
+.whatsapp-float b>.tb-arrow-icon{width:18px;height:18px}
+.tb-mobile-card-cta>span>.tb-arrow-icon{display:block;width:15px;height:15px}
+.tb-mobile-journeys-title a .tb-arrow-icon{width:14px;height:14px}
+@media (max-width:740px){
+  .tb-carousel-controls button,.tb-guest-controls .tb-guest-arrow{min-width:44px;min-height:44px;touch-action:manipulation}
+}

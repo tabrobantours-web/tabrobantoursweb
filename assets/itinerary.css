@@ -28,7 +28,7 @@
 .iti-route h2{font-size:13px;letter-spacing:.1em;text-transform:uppercase;font-weight:600;color:#63786b;margin:0 0 10px}
 .iti-route ol{padding:0;list-style:none;display:flex;align-items:center;flex-wrap:wrap;gap:7px 11px;margin:0;line-height:1.45}
 .iti-route li{display:flex;align-items:center;gap:11px;font-size:14px;color:var(--forest);font-weight:500}
-.iti-route li:not(:last-child)::after{content:"→";color:#988258;font-size:13px}
+.iti-route li:not(:last-child)::after{content:"";display:block;width:14px;height:14px;flex:none;background:#988258;-webkit-mask:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22black%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M4%2012h15m-6-6%206%206-6%206%22%2F%3E%3C%2Fsvg%3E") center/contain no-repeat;mask:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22black%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M4%2012h15m-6-6%206%206-6%206%22%2F%3E%3C%2Fsvg%3E") center/contain no-repeat}
 .iti-highlights{padding:clamp(48px,7vw,95px) 0;background:var(--ivory)}
 .iti-section-heading{display:flex;justify-content:space-between;align-items:flex-end;gap:26px;margin-bottom:26px}
 .iti-section-heading .section-title{font-size:clamp(36px,4.3vw,64px);line-height:1.02;color:var(--forest)}
