@@ -10,14 +10,19 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;600&family=Italiana&display=swap" rel="stylesheet"/>
   <link rel="stylesheet" href="assets/styles.css"/>
+  <link rel="stylesheet" href="assets/home-hero.css?v=9"/>
+  <link rel="stylesheet" href="assets/seasonal-explorer.css?v=1"/>
+  <link rel="stylesheet" href="assets/home-explore.css?v=2"/>
+  <link rel="stylesheet" href="assets/guest-gallery.css?v=1"/>
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml"/>
+  <link rel="preload" as="image" href="assets/ella-tea-plantations-hero.jpg"/>
 </head>
-<body>
+<body class="tb-home-preview">
   
     <div class="scroll-progress" aria-hidden="true"><span></span></div>
     <header class="site-header" data-header>
-      <a class="brand brand--header-box" href="index.html" aria-label="Tabroban Tours home">
-        <img class="brand-logo brand-logo--header" src="assets/tabroban-logo-top.png" alt="Tabroban Tours — Stories of Tabroban, Journeys for today"/>
+      <a class="brand tb-home-brand" href="index.html" aria-label="Tabroban Tours home">
+        <img class="brand-logo brand-logo--header" src="assets/tabroban-logo-top.png" data-home-logo="assets/Tabroban%20Logo-04%20White%20copy.webp" alt="Tabroban Tours — Stories of Tabroban, Journeys for today"/>
       </a>
       <nav class="desktop-nav" aria-label="Primary navigation">
         <a class="nav-link is-active" href="index.html">Home</a>
@@ -55,33 +60,202 @@
     </div>
     
   <main>
-<section class="hero hero--home">
-  <div class="hero__media" data-parallax data-speed="0.16" style="background-image:url('https://images.unsplash.com/photo-1711100358840-ce6fd71c31b3?auto=format&fit=crop&fm=jpg&ixlib=rb-4.1.0&q=82&w=2400')"></div>
-  <div class="hero__veil"></div>
-  <div class="hero__grain"></div>
-  <div class="hero__content container">
-    <div class="hero__kicker reveal">Sri Lanka · Private by design</div>
-<div class="hero__copy">
-      <h1 class="display reveal">Beyond the map.<br><em>Into the island.</em></h1>
-      <p class="reveal">Private, tailor-made journeys shaped around your interests, pace and travel style — with a local guide, private ride and one team coordinating the details.</p>
-      <div class="hero__actions reveal">
-        <a class="button button--gold magnetic" href="plan-my-trip.html">Plan my journey <span>↗</span></a>
-        <a class="button button--glass magnetic" href="tours.html">Explore tours <span>→</span></a>
+<section class="tb-hero" aria-label="Explore Sri Lanka">
+  <div class="tb-hero-backdrop" aria-hidden="true"><img class="tb-hero-photo" src="assets/ella-tea-plantations-hero.jpg" alt="" width="2560" height="1705" fetchpriority="high" decoding="async"/></div>
+  <div class="tb-hero-content">
+    <div class="tb-hero-copy">
+      <p class="tb-location">Private, tailor-made journeys</p>
+      <h1>SRI LANKA<span>.</span></h1>
+      <p class="tb-hero-tagline">Beyond the map. Into the island.</p>
+      <p class="tb-hero-lede">Private journeys shaped around your interests, pace and travel style — with a local guide, private ride and one team coordinating the details.</p>
+      <div class="tb-actions">
+        <a href="plan-my-trip.html" class="tb-primary">Plan my journey</a>
+        <a href="tours.html" class="tb-secondary">Explore tours</a>
+      </div>
+      <div class="tb-travel-types" aria-label="Explore by travel interest">
+        <button type="button" data-jump-tour="4" aria-label="Explore mountain and hiking tours"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M2 26 12 9l5 8 5-12 8 21H2Z"/><path d="m8 16 4 3 4-3m3-3 3 3 3-3"/></svg><span>Mountains</span></button>
+        <button type="button" data-jump-tour="5" aria-label="Explore wildlife tours"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M9 3 2 15h4l-4 8h14l-4-8h4L9 3Zm0 20v5m15-24-8 13h5l-4 7h14l-4-7h4L24 4Zm0 20v4"/></svg><span>Wildlife</span></button>
+        <button type="button" data-jump-tour="0" aria-label="Explore beach and coastal tours"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M16 3v18m0-16 11 14H16m-2-11L5 19h9M2 22h28l-5 5H7l-5-5Zm1 8c3-2 5-2 8 0 3-2 5-2 8 0 3-2 5-2 8 0"/></svg><span>Coast</span></button>
+        <button type="button" data-jump-tour="3" aria-label="Explore adventure tours"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M16 3 2 27h28L16 3Zm0 8-6 16m6-16 6 16M6 27h20"/></svg><span>Adventure</span></button>
+        <button type="button" data-jump-tour="9" aria-label="Explore wellness and meditation tours"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><circle cx="16" cy="7" r="3"/><path d="M16 12c-3 0-5 2-6 5l-3 4-4-1m13-8c3 0 5 2 6 5l3 4 4-1M16 13v9m-4-2-6 5c-2 2-1 4 2 4h16c3 0 4-2 2-4l-6-5m-4 3-6 3m6-3 6 3"/></svg><span>Meditation</span></button>
+        <button type="button" data-jump-tour="2" aria-label="Explore historical and cultural tours"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M3 11 16 3l13 8H3Zm2 2h22M7 14v12m6-12v12m6-12v12m6-12v12M5 26h22M3 29h26"/></svg><span>Historical</span></button>
       </div>
     </div>
+    <aside class="tb-journeys" aria-label="Handpicked journeys">
+      <div class="tb-mobile-journeys-title">
+        <h2>Handpicked journeys</h2>
+        <a href="tours.html">All tours <span aria-hidden="true">↗</span></a>
+      </div>
+      <div class="tb-feature-copy" aria-live="polite" aria-atomic="true">
+        <div data-tour-copy>
+          <div class="tb-active-duration" data-active-duration>3 days · 2 nights</div>
+          <h2 data-active-title>Southern Beach Escape</h2>
+          <p data-active-description>Golden shores, Galle Fort and a relaxed coastal escape from Bentota to Unawatuna.</p>
+          <a class="tb-active-cta" data-active-link href="tour-southern-beach-escape.html">View itinerary ↗</a>
+        </div>
+      </div>
+      <div class="tb-journey-track" data-journey-track tabindex="0" aria-label="Browse all 13 Sri Lanka itineraries">
+        <a class="tb-journey-card" href="tour-southern-beach-escape.html" data-duration="3 days · 2 nights" aria-label="Explore Southern Beach Escape, 3 days / 2 nights">
+      <img src="assets/itinerary-covers/southern-beach-escape.webp" alt="Turquoise coastal bay with colourful fishing boats" class="iti-cover-photo" style="--cover-position:50% 60%" width="1535" height="2048" loading="eager" decoding="async"/>
+      <div class="tb-journey-info">
+        <span class="tb-mobile-duration">3 days · 2 nights</span>
+        <span class="tb-card-category">Beach escape · 3 days · 2 nights</span>
+        <h3>Southern Beach Escape</h3>
+        <p>Golden shores, Galle Fort and a relaxed coastal escape from Bentota to Unawatuna.</p>
+        <span class="tb-mobile-card-cta" aria-hidden="true">View itinerary <span>↗</span></span>
+      </div>
+    </a>
+        <a class="tb-journey-card" href="tour-colombo-kandy-city-tour.html" data-duration="4 days · 3 nights" aria-label="Explore Colombo &amp; Kandy City Tour, 4 days / 3 nights">
+      <img src="assets/itinerary-covers/colombo-kandy-city-tour.webp" alt="Queen&#x27;s Hotel with an elephant and street activity in Kandy" class="iti-cover-photo" style="--cover-position:50% 59%" width="941" height="1672" loading="eager" decoding="async"/>
+      <div class="tb-journey-info">
+        <span class="tb-mobile-duration">4 days · 3 nights</span>
+        <span class="tb-card-category">City &amp; culture · 4 days · 3 nights</span>
+        <h3>Colombo &amp; Kandy City Tour</h3>
+        <p>Explore Kandy’s sacred landmarks and gardens before discovering Colombo’s city life and shopping.</p>
+        <span class="tb-mobile-card-cta" aria-hidden="true">View itinerary <span>↗</span></span>
+      </div>
+    </a>
+        <a class="tb-journey-card" href="tour-cultural-triangle-tour.html" data-duration="5 days · 4 nights" aria-label="Explore Cultural Triangle Tour, 5 days / 4 nights">
+      <img src="assets/itinerary-covers/cultural-triangle-tour.webp" alt="Sigiriya Rock Fortress rising above a misty forest" class="iti-cover-photo" style="--cover-position:50% 58%" width="1365" height="2048" loading="eager" decoding="async"/>
+      <div class="tb-journey-info">
+        <span class="tb-mobile-duration">5 days · 4 nights</span>
+        <span class="tb-card-category">Heritage · 5 days · 4 nights</span>
+        <h3>Cultural Triangle Tour</h3>
+        <p>Discover Sigiriya, Dambulla and the ancient city of Polonnaruwa, with time for village landscapes.</p>
+        <span class="tb-mobile-card-cta" aria-hidden="true">View itinerary <span>↗</span></span>
+      </div>
+    </a>
+        <a class="tb-journey-card" href="tour-sri-lanka-classic-tour.html" data-duration="7 days · 6 nights" aria-label="Explore Sri Lanka Classic Tour, 7 days / 6 nights">
+      <img src="assets/itinerary-covers/sri-lanka-classic-tour.webp" alt="Blue train winding through tropical greenery with a traveller at the doorway" class="iti-cover-photo" style="--cover-position:50% 56%" width="941" height="1672" loading="lazy" decoding="async"/>
+      <div class="tb-journey-info">
+        <span class="tb-mobile-duration">7 days · 6 nights</span>
+        <span class="tb-card-category">Island circuit · 7 days · 6 nights</span>
+        <h3>Sri Lanka Classic Tour</h3>
+        <p>A compact island journey through ancient heritage, scenic railway, safari and the southern coastline.</p>
+        <span class="tb-mobile-card-cta" aria-hidden="true">View itinerary <span>↗</span></span>
+      </div>
+    </a>
+        <a class="tb-journey-card" href="tour-hill-country-scenic-train-journey.html" data-duration="6 days · 5 nights" aria-label="Explore Hill Country &amp; Scenic Train Journey, 6 days / 5 nights">
+      <img src="assets/itinerary-covers/hill-country-scenic-train-journey.webp" alt="Winding road through green tea plantations and mountain slopes" class="iti-cover-photo" style="--cover-position:50% 56%" width="1536" height="2048" loading="lazy" decoding="async"/>
+      <div class="tb-journey-info">
+        <span class="tb-mobile-duration">6 days · 5 nights</span>
+        <span class="tb-card-category">Hill country · 6 days · 5 nights</span>
+        <h3>Hill Country &amp; Scenic Train Journey</h3>
+        <p>Tea estates, cool mountain towns, waterfalls and a scenic train journey to Ella.</p>
+        <span class="tb-mobile-card-cta" aria-hidden="true">View itinerary <span>↗</span></span>
+      </div>
+    </a>
+        <a class="tb-journey-card" href="tour-wildlife-safari-adventure.html" data-duration="7 days · 6 nights" aria-label="Explore Wildlife &amp; Safari Adventure, 7 days / 6 nights">
+      <img src="assets/itinerary-covers/wildlife-safari-adventure.webp" alt="Leopard resting on a rock among green foliage" class="iti-cover-photo" style="--cover-position:50% 48%" width="1365" height="2048" loading="lazy" decoding="async"/>
+      <div class="tb-journey-info">
+        <span class="tb-mobile-duration">7 days · 6 nights</span>
+        <span class="tb-card-category">Wildlife &amp; safari · 7 days · 6 nights</span>
+        <h3>Wildlife &amp; Safari Adventure</h3>
+        <p>Explore rainforest biodiversity and Sri Lanka’s wild elephant habitats with guided safaris.</p>
+        <span class="tb-mobile-card-cta" aria-hidden="true">View itinerary <span>↗</span></span>
+      </div>
+    </a>
+        <a class="tb-journey-card" href="tour-sri-lanka-family-holiday.html" data-duration="8 days · 7 nights" aria-label="Explore Sri Lanka Family Holiday, 8 days / 7 nights">
+      <img src="assets/itinerary-covers/sri-lanka-family-holiday.webp" alt="Two children and an adult with a blue travel vehicle" class="iti-cover-photo" style="--cover-position:50% 34%" width="1365" height="2048" loading="lazy" decoding="async"/>
+      <div class="tb-journey-info">
+        <span class="tb-mobile-duration">8 days · 7 nights</span>
+        <span class="tb-card-category">Family holiday · 8 days · 7 nights</span>
+        <h3>Sri Lanka Family Holiday</h3>
+        <p>Share family-friendly heritage, gardens, wildlife experiences and an easy beach resort stay.</p>
+        <span class="tb-mobile-card-cta" aria-hidden="true">View itinerary <span>↗</span></span>
+      </div>
+    </a>
+        <a class="tb-journey-card" href="tour-romantic-honeymoon-escape.html" data-duration="7 days · 6 nights" aria-label="Explore Romantic Honeymoon Escape, 7 days / 6 nights">
+      <img src="assets/itinerary-covers/romantic-honeymoon-escape.webp" alt="A couple embracing by a tropical beach" class="iti-cover-photo" style="--cover-position:50% 34%" width="1364" height="2048" loading="lazy" decoding="async"/>
+      <div class="tb-journey-info">
+        <span class="tb-mobile-duration">7 days · 6 nights</span>
+        <span class="tb-card-category">Honeymoon · 7 days · 6 nights</span>
+        <h3>Romantic Honeymoon Escape</h3>
+        <p>A private journey for two, from misty tea hills and scenic rail to quiet southern beaches.</p>
+        <span class="tb-mobile-card-cta" aria-hidden="true">View itinerary <span>↗</span></span>
+      </div>
+    </a>
+        <a class="tb-journey-card" href="tour-sri-lanka-highlights.html" data-duration="10 days · 9 nights" aria-label="Explore Sri Lanka Highlights, 10 days / 9 nights">
+      <img src="assets/itinerary-covers/sri-lanka-highlights.webp" alt="Galle Fort lighthouse with palms and coastal greenery" class="iti-cover-photo" style="--cover-position:37% 53%" width="1365" height="2048" loading="lazy" decoding="async"/>
+      <div class="tb-journey-info">
+        <span class="tb-mobile-duration">10 days · 9 nights</span>
+        <span class="tb-card-category">Island circuit · 10 days · 9 nights</span>
+        <h3>Sri Lanka Highlights</h3>
+        <p>A balanced ten-day adventure through ancient sites, tea country, wildlife and coastal relaxation.</p>
+        <span class="tb-mobile-card-cta" aria-hidden="true">View itinerary <span>↗</span></span>
+      </div>
+    </a>
+        <a class="tb-journey-card" href="tour-sri-lanka-wellness-ayurveda-retreat.html" data-duration="10 days · 9 nights" aria-label="Explore Sri Lanka Wellness &amp; Ayurveda Retreat, 10 days / 9 nights">
+      <img src="assets/itinerary-covers/sri-lanka-wellness-ayurveda-retreat.webp" alt="A woman meditating on a rock beside a mountain stream" class="iti-cover-photo" style="--cover-position:68% 48%" width="1365" height="2048" loading="lazy" decoding="async"/>
+      <div class="tb-journey-info">
+        <span class="tb-mobile-duration">10 days · 9 nights</span>
+        <span class="tb-card-category">Wellness · 10 days · 9 nights</span>
+        <h3>Sri Lanka Wellness &amp; Ayurveda Retreat</h3>
+        <p>Unhurried time at a south-west coast wellness retreat, with mindful routines and optional local discovery.</p>
+        <span class="tb-mobile-card-cta" aria-hidden="true">View itinerary <span>↗</span></span>
+      </div>
+    </a>
+        <a class="tb-journey-card" href="tour-ultimate-sri-lanka-discovery.html" data-duration="14 days · 13 nights" aria-label="Explore Ultimate Sri Lanka Discovery, 14 days / 13 nights">
+      <img src="assets/itinerary-covers/ultimate-sri-lanka-discovery.webp" alt="Ancient brick stupa and tropical trees reflected in water" class="iti-cover-photo" style="--cover-position:56% 46%" width="1367" height="2048" loading="lazy" decoding="async"/>
+      <div class="tb-journey-info">
+        <span class="tb-mobile-duration">14 days · 13 nights</span>
+        <span class="tb-card-category">Grand island circuit · 14 days · 13 nights</span>
+        <h3>Ultimate Sri Lanka Discovery</h3>
+        <p>Fourteen days connecting sacred cities, hill country, wildlife sanctuaries and the coast.</p>
+        <span class="tb-mobile-card-cta" aria-hidden="true">View itinerary <span>↗</span></span>
+      </div>
+    </a>
+        <a class="tb-journey-card" href="tour-ramayana-ravana-heritage-trail.html" data-duration="8 days · 7 nights" aria-label="Explore Ramayana &amp; Ravana Heritage Trail, 8 days / 7 nights">
+      <img src="assets/itinerary-covers/ramayana-ravana-heritage-trail.webp" alt="Colourful sculpted Hindu temple towers under a blue sky" class="iti-cover-photo" style="--cover-position:50% 51%" width="941" height="1672" loading="lazy" decoding="async"/>
+      <div class="tb-journey-info">
+        <span class="tb-mobile-duration">8 days · 7 nights</span>
+        <span class="tb-card-category">Ramayana heritage · 8 days · 7 nights</span>
+        <h3>Ramayana &amp; Ravana Heritage Trail</h3>
+        <p>Follow sacred landmarks linked to Ramayana traditions and local beliefs from Chilaw to Kataragama.</p>
+        <span class="tb-mobile-card-cta" aria-hidden="true">View itinerary <span>↗</span></span>
+      </div>
+    </a>
+        <a class="tb-journey-card" href="tour-sri-lanka-indian-family-culture-holiday.html" data-duration="6 days · 5 nights" aria-label="Explore Sri Lanka Indian Family &amp; Culture Holiday, 6 days / 5 nights">
+      <img src="assets/itinerary-covers/sri-lanka-indian-family-culture-holiday.webp" alt="A traveller on a boat amid lotus flowers at sunset" class="iti-cover-photo" style="--cover-position:50% 46%" width="1582" height="2048" loading="lazy" decoding="async"/>
+      <div class="tb-journey-info">
+        <span class="tb-mobile-duration">6 days · 5 nights</span>
+        <span class="tb-card-category">Family &amp; culture · 6 days · 5 nights</span>
+        <h3>Sri Lanka Indian Family &amp; Culture Holiday</h3>
+        <p>A leisure-first private holiday for Indian families, with city sights, tea country and beach time.</p>
+        <span class="tb-mobile-card-cta" aria-hidden="true">View itinerary <span>↗</span></span>
+      </div>
+    </a>
+      </div>
+      <div class="tb-carousel-footer">
+        <div class="tb-progress" aria-hidden="true"><span data-slide-progress></span></div>
+        <div class="tb-carousel-controls">
+          <button type="button" data-slide-prev aria-label="Previous tour"><span aria-hidden="true">‹</span></button>
+          <button type="button" data-slide-next aria-label="Next tour"><span aria-hidden="true">›</span></button>
+        </div>
+      </div>
+    </aside>
   </div>
-  <section class="journey-finder container reveal" aria-label="Quick tour finder">
-  <div class="journey-finder__tabs">
-    <button class="is-active">Round tour</button><button>Day tour</button><button>Special interest</button>
-  </div>
-  <form class="glass journey-finder__form" action="plan-my-trip.html">
-    <label><span>Travel style</span><select><option>Private guided</option><option>Family</option><option>Honeymoon</option><option>Luxury</option></select></label>
-    <label><span>Duration</span><select><option>4–7 days</option><option>8–12 days</option><option>13+ days</option></select></label>
-    <label><span>Interest</span><select><option>Culture + nature</option><option>Wildlife</option><option>Beach</option><option>Adventure</option></select></label>
-    <label><span>When</span><input type="month" aria-label="Travel month"/></label>
-    <button class="finder-submit" type="submit" aria-label="Start planning">↗</button>
-  </form>
 </section>
+
+<section class="tb-finder-section" aria-label="Tour Finder">
+  <div class="tb-finder">
+    <div class="tb-finder-top">
+      <h2>Tour Finder</h2>
+      <div class="tb-finder-tabs" role="group" aria-label="Tour type">
+        <button type="button" aria-pressed="true" data-tour-type="Round tour">Round tour</button>
+        <button type="button" aria-pressed="false" data-tour-type="Day tour">Day tour</button>
+        <button type="button" aria-pressed="false" data-tour-type="Special interest">Special interest</button>
+      </div>
+    </div>
+    <form class="tb-finder-fields" action="plan-my-trip.html" method="get">
+      <input type="hidden" name="tourType" value="Round tour"/>
+      <label><span>Travel style</span><select name="style"><option>Private guided</option><option>Family</option><option>Honeymoon</option><option>Luxury</option></select></label>
+      <label><span>Duration</span><select name="duration"><option>4–7 days</option><option>8–12 days</option><option>13+ days</option></select></label>
+      <label><span>Interest</span><select name="interest"><option>Culture + nature</option><option>Wildlife</option><option>Beach</option><option>Adventure</option></select></label>
+      <label><span>When</span><input type="month" name="month" aria-label="Travel month"/></label>
+      <button class="tb-find" type="submit">Find my tour</button>
+    </form>
+  </div>
 </section>
 
 
@@ -108,6 +282,81 @@
   </div>
 </section>
 
+<section class="tb-seasonal-standalone" aria-label="Explore Sri Lanka by month">
+  <div class="container">
+    <div class="tb-seasonal-explorer" id="seasonal-explorer">
+      <div class="tb-season-map">
+        <div class="tb-season-map-head">
+          <div><span class="tb-season-map-label">Seasonal travel map</span><h3>Sri Lanka</h3></div>
+          <span class="tb-season-map-month" data-season-map-month>January</span>
+        </div>
+        <svg class="tb-season-svg" viewBox="0 0 460 570" role="img" aria-labelledby="tb-season-svg-title tb-season-svg-desc">
+          <title id="tb-season-svg-title">Sri Lanka recommended travel regions</title>
+          <desc id="tb-season-svg-desc">January travel recommendations: Galle Fort, Mirissa, Ella and Yala National Park.</desc>
+          <defs>
+            <pattern id="tb-season-grid" width="35" height="35" patternUnits="userSpaceOnUse"><path d="M35 0H0V35" fill="none" stroke="rgba(215,238,225,.075)" stroke-width="1"/></pattern>
+          </defs>
+          <rect x="0" y="0" width="460" height="570" fill="url(#tb-season-grid)" opacity=".65"/>
+          <g class="tb-map-orientation" transform="translate(411 43)" aria-hidden="true"><text x="0" y="-11" text-anchor="middle">N</text><path d="M0 0-5 13 0 10 5 13Z" fill="currentColor"/></g>
+          <g class="tb-map-land" fill-rule="evenodd"><path class="tb-map-district" data-district="LK-53" d="M249,142.6L249,144.6L250.5,145.7L250.5,145.7L249.2,147L248,148.4L248,148.4L250,149.9L252.1,149.8L253.9,148.1L255.2,145.9L256,143.8L256.1,143.8L260.6,149.3L264.7,156.3L266.4,158L268.7,158.7L270.5,160.2L273.3,166.8L274,167.5L274.7,168.3L274.7,168.3L277.8,169.7L279.4,173.1L281.2,179.7L281.5,178.5L281.9,178L282.6,178.2L282.6,178.2L283.8,178.9L283.5,180.1L287,184L288.2,185.9L288.2,188.2L287.2,189.1L285.9,189.7L284.7,191.1L284.7,191.1L285.6,190.9L286.6,190.6L286.8,190.5L287.3,190.2L287.3,190.2L290,196.2L290.5,199.3L287.3,199.9L287.3,199.9L287.9,197.8L287.1,196.1L285.7,195.9L284.7,198.1L285,199.8L285.9,201L286.4,202.3L285.5,204.3L284.7,203.7L283.4,202.6L281.2,201.3L278.9,200.8L276.8,201.7L275.2,203.9L275.8,205L277.7,204.7L280.4,202.6L282.2,204.5L283.8,206.8L285.8,208.7L288.6,209.5L294.4,209.4L296.4,208.2L295.1,205.2L298.4,203.6L299.7,203.2L301.2,203.3L301.2,203.4L302.7,204.2L304.1,205.7L305.2,207.5L306.1,212.6L308,219.2L308.1,220.9L308.2,222.6L306.5,221.5L304.9,218.1L303.4,217.4L303.3,218.3L303.9,222.5L304,222.8L304.7,224.4L305.5,224.8L306.3,225.2L306.3,225.2L308,225.2L309.4,225.8L310.2,230.7L311.2,234.1L311.3,234.6L311.6,236.7L300.2,235.5L298.1,236.3L296.2,236.3L294.6,236.3L293.4,237.5L292.6,239L291.6,239.8L290.8,240.5L290,243.9L289.3,245.1L287.5,249.3L284.3,250L283.7,249.8L283.2,249.5L284.7,248.5L285.4,246.9L284.9,244.5L285,242.9L284.8,241.2L283.9,239.9L282.3,240.1L280,238.9L278,237.3L275.9,236.1L273.6,236.1L264,233.8L258.7,234.3L257.1,232.7L256.5,230.1L254.6,228.5L252.5,227.7L251.1,225.5L249.2,226.1L251.9,216.3L252.2,214.6L252.7,213.1L254.3,211.6L256.1,210.4L257.1,208.5L256.3,206.5L254.8,205.4L253.7,204L251.9,199.7L248.6,194.7L248,191.6L246.7,190.3L245.6,189.1L245.5,186.5L247.5,181.9L246.5,179.2L244.1,174.1L244.1,168.6L246.2,165.4L247.7,162.1L246.5,161.2L245.5,159.8L243.5,157.7L238,153.8L234.8,152L231,151.9L227.5,153.3L228,151.1L229.1,149.3L234.1,147L239.9,146.2L242.4,145.5L244.6,144.2L247,143.5L249,142.6L249,142.6Z"><title>Trincomalee</title></path>
+<path class="tb-map-district" data-district="LK-45" d="M211.4,83L226.4,95.2L226.5,95.4L227.4,96.9L228.8,98.6L231.5,101.2L233.3,103.4L231.7,104.3L231.7,104.3L230.9,103.9L230.8,103.8L230.7,103.8L229.4,102.1L228.7,101.7L228.7,101.7L226.4,101.3L225.4,101.6L225.9,102.7L226,103L232.6,109.1L235.2,110.5L235.2,110.5L234.2,109L233.5,107.5L233.9,106.4L235.6,106L236.4,106.6L237.8,110.5L239,113L243.8,122.6L242.9,122.3L240.2,121.3L238.5,121.2L237.8,123.1L238.8,123.5L240.8,123.9L242.7,125L242.7,125.2L243,127.9L243,127.9L243.8,127.9L244.3,127.2L244.6,126.9L245.1,126.7L245.7,126.3L245.7,126.3L246.3,128.8L246.4,129.1L248.2,133.2L250.6,136.9L253,138.5L253.2,138.7L253.5,138.9L253.5,139.8L252.9,140.7L251.7,141.1L251.4,140.8L250,138.5L248.5,137.7L245,136.8L243,135.9L243.9,137.2L244.4,137.9L249,142.2L249,142.6L249,142.6L247,143.5L244.6,144.2L242.4,145.5L239.9,146.2L234.1,147L229.1,149.3L231.4,140.6L229.9,138.6L225.8,136.1L221.8,135.5L220,136.7L218,137.2L218.2,135.5L219.4,133.7L218,131.1L214.6,130.7L214.1,126.6L210.2,125.1L206,125.2L205.7,125.9L205.5,126.5L204.3,127.2L203,127.8L200.9,129.7L197.8,131.1L195.8,128.2L192.6,126.2L188.3,126.3L185.8,126.2L183.5,126.4L183.2,128.3L184.2,129.6L186,129.9L186.2,130.9L186.2,132.1L186.6,134.3L186.8,136.4L184.5,139.9L181,142.7L175.1,146.4L154.2,147.6L155.8,143L155.2,142.1L154.6,141L155,139.5L155.7,138L156.1,136.6L156.7,135.3L159.5,134.4L159.7,131.8L159.4,128.8L159.8,126.9L159.9,124.9L159.8,124L159.5,123.1L157.2,119.4L156.4,115.2L156.3,110.8L159.6,111.2L159.3,107.7L162.6,103.4L172.3,102.3L175.8,102.2L179.2,102.8L182.6,102.5L184.8,97L186.5,96.9L192.2,97.2L195.5,97L197.6,95.9L199.4,90.1L200,89.9L200.9,91.1L203.4,93.2L206.3,94.8L206,91.9L206.3,88.9L209,86.8L209.3,84.7L209.9,84.1L210.6,83.6L211.3,83L211.4,83Z"><title>Mulativu|Mullaitivu</title></path>
+<path class="tb-map-district" data-district="LK-41" d="M188,67.3L188.3,67.5L188.3,66.5L183.7,64.2L172.5,55.1L163.4,44.5L158.8,42L151.5,40.3L149.6,38.9L149.3,37L152,35.8L152.8,35.7L155.5,35.3L160.7,35L163.3,35.5L165,36.7L166.2,40.9L167.4,42.6L184,62.1L186.4,63.9L191.4,66.8L211.4,83L211.3,83L210.6,83.6L209.9,84.1L201.3,78.2L198.3,76.8L195.7,76.2L195.3,76L194.9,75.8L192.6,74.1L191.8,73.6L190.9,73.5L189.8,73.5L189.6,72.2L188,67.3ZM164.4,62.4L157.9,59.5L155.6,58.2L154,58.2L154.3,61.3L155.2,62.2L156.5,63.2L157.3,64.5L156.5,66.1L155.6,66.4L154.6,65.9L153.8,65.2L151.4,63.9L146.6,59.8L143.9,58.6L143.9,58.7L145.3,60.2L147.8,62.3L149.2,63.9L146.1,63.3L143.1,62L137,58.6L132.1,54.8L129.2,53.8L128.9,53.6L127.8,52.9L126.8,52.5L126.7,53.4L125.3,52.5L124.7,51.2L124.5,49.8L124,48.1L123.2,46.7L122.7,46L121.4,44.3L120.5,42.8L123.3,41.5L128.3,36.8L130.5,35.8L130.5,35.8L140.4,36.7L145.6,36.1L147.5,36.4L148.2,38.1L148.1,40.8L148.5,41.7L149.6,42L150.6,42.2L153.6,43L154.3,43.3L154.9,44.4L156.2,44.4L157.3,44.1L157.7,43.9L158.3,43.9L158.8,43.8L158.8,43.8L159.7,44.4L160.2,44.6L163.7,48.5L168.8,54L168.8,54.1L167.1,57.7L164.4,62.4ZM97.8,77.2L96.8,78.1L95.8,79.1L92.6,79.3L89.6,78.3L88.3,76.7L88.3,71.4L88.7,70.1L89.5,70.3L90.4,71.4L90.9,72.7L93.1,73.4L95.7,73.6L96.4,74.1L97.8,77.2ZM118.8,62.1L116.8,60.7L114.8,57.8L111.8,51.7L113.2,49.5L113.5,46.7L114.3,44.4L117.1,43.8L118.5,44.2L118.5,44.2L118.7,45.3L118.2,46.8L117.8,48.6L117.9,50.3L118.1,51.7L118.1,51.8L118.2,52.1L118.6,53.1L119.2,53.8L119.7,54.3L120.2,54.4L122.6,54.3L123.1,54.7L123.2,56.6L123.6,57.4L125,58.3L127,59.1L128.6,60.1L128.7,60.4L129.2,61.3L128.3,62.2L126.6,62.2L124.8,61.6L123.6,60.8L122.7,60.6L120.4,62L118.8,62.1L118.8,62.1Z"><title>Jaffna</title></path>
+<path class="tb-map-district" data-district="LK-42" d="M168.8,54L174.9,60.6L178.8,63.1L188,67.3L189.6,72.2L189.8,73.5L188.3,73.6L187.3,74L187.1,74.2L186.9,74.7L186.4,74.9L184.7,73.7L184,73.6L179.9,73.7L178.7,73.3L169.7,65.5L165.8,63L165.8,63L164.4,62.4L167.1,57.7L168.8,54.1L168.8,54ZM145.9,114.4L146.7,111.3L146.7,103.8L147,102.7L146.7,102L145.2,101.7L141.7,99.9L140.4,98.6L139.5,96.2L139.4,95.8L138.8,92.8L138.7,91.1L140.2,89.5L143,88.1L146.1,87.1L148.7,86.7L149.8,86.1L152.6,82.4L152.9,82.2L153.4,81.8L154.4,81.2L155.5,80.8L157,80.6L155.8,78.4L155,77.4L154.3,76.4L152.4,74.6L150,72.7L140.6,67.2L138.7,64.9L142.8,65L146.6,66.5L154.3,71L161.6,72.8L163.5,74L166.5,76.7L167.2,78.1L165.7,78.8L166,79.7L166.5,80.6L165.7,81.5L165.7,81.5L168.4,83.2L174.6,81.7L186.1,77.2L189.2,77.5L195.9,79.3L203.9,82.9L209.9,84.1L209.9,84.1L209.3,84.7L209,86.8L206.3,88.9L206,91.9L206.3,94.8L203.4,93.2L200.9,91.1L200,89.9L199.4,90.1L197.6,95.9L195.5,97L192.2,97.2L186.5,96.9L184.8,97L182.6,102.5L179.2,102.8L175.8,102.2L172.3,102.3L162.6,103.4L159.3,107.7L159.6,111.2L156.3,110.8L153.9,112.6L151.2,114L146.8,114.4L145.9,114.4Z"><title>Kilinochchi</title></path>
+<path class="tb-map-district" data-district="LK-43" d="M120.9,196L121.4,195.5L121.6,194.8L122.9,190.9L123,190.8L123.1,190.7L123.4,189.5L124.6,187L125.7,174.5L122.6,166.6L122.9,165.2L123.1,156.1L123.1,156L122.8,153L122.4,151.5L121.8,150.3L121.3,149.1L122.4,148.4L124.1,148.1L125.3,147.8L132.6,141.1L136.5,139.2L138.1,137.8L138.9,134.7L140.4,131.5L141.3,127.1L145.4,116.5L145.5,115.9L145.9,114.4L146.8,114.4L151.2,114L153.9,112.6L156.3,110.8L156.4,115.2L157.2,119.4L159.5,123.1L159.8,124L159.9,124.9L159.8,126.9L159.4,128.8L159.7,131.8L159.5,134.4L156.7,135.3L156.1,136.6L155.7,138L155,139.5L154.6,141L155.2,142.1L155.8,143L154.2,147.6L175.1,146.4L178.5,148.1L180.5,151.2L182.4,156.1L181.8,160.6L175,163.1L167.8,164L163.2,163.5L159.7,165.4L157.8,169.7L154.5,170.1L154,172L154,173.6L157,175.9L161.8,182.1L149.5,185.4L143.3,185.3L137.6,183L138.6,190.5L138.4,202.4L137.1,202.3L136.1,201.7L132.7,199.8L129.5,198.5L125.7,198.1L122.4,196.8L120.9,196ZM95.7,131.5L94.3,131L93.7,129.7L94.1,128.5L95.7,127.9L101.4,127.9L103.9,128.6L106.5,129.2L111.9,131.3L117.1,134.3L121.4,138.5L121.4,138.5L119.3,138.1L115.7,136.3L113.5,135.9L116.8,139.6L119.4,142.6L120.5,144.6L117.5,144.2L115.5,142.7L114.1,141L113.1,140.3L111.8,139.6L106.6,134.9L104,133.8L101.4,132.6L99.5,132.1L98.5,131.8L95.7,131.5Z"><title>Mannar</title></path>
+<path class="tb-map-district" data-district="LK-62" d="M110.1,361.9L104.7,321.7L103.9,320.1L104.4,319.5L104.8,319.4L105.7,320.1L105.9,317.9L106.6,315.3L106.7,314.1L106.9,312.8L106.2,310.9L105.2,309.1L105,308L104.8,306.8L104.8,302.1L101.9,287.7L101.6,286.1L100.1,282.9L98.8,276.3L96.7,271.1L93.5,256.6L93.5,252.5L94,252.8L94.1,252.8L94.1,252.8L94.1,253L94.4,253.4L94.8,251L94.2,243.5L93.5,241.2L95.6,239.8L97.6,237.2L99,234.3L99.6,231.9L100.2,230.3L103.9,224.4L103.9,224.5L102,229L99.6,233.2L100.1,234.3L100.2,234.5L101.2,235.4L102.4,235.9L103.9,235.9L102.7,239.4L101.4,242L100.8,242.4L100.2,242.5L99.8,242.8L99.6,244.2L99.7,247.2L99.6,248.2L97.4,255L97.5,256.3L97.7,258.8L99.9,261.5L100.5,262.2L98,267.5L102,270.5L107.9,270.9L110.9,268.8L110.3,266.5L109.4,264.7L109,264.1L108.6,263.5L107.4,262.1L106.2,261.3L105.8,259.9L110.1,251.7L109.9,250.3L109.3,249.2L108.7,248.2L108.3,247.3L108.2,245.7L108.4,243.1L108.3,242L108.3,242L108.3,241.8L107.9,240.8L107.7,240.7L107.5,240.4L107.2,239.9L107.5,238.5L108.1,237.3L109.7,235.1L110.1,233.7L110.3,231L111.5,225.6L112.7,213.1L113.5,211.7L114.3,211L115,210.1L115.2,208.3L115.2,202.9L116,200.3L117.7,198.6L119.7,197.3L120.9,196L122.4,196.8L125.7,198.1L129.5,198.5L132.7,199.8L136.1,201.7L136.8,207L134.5,211.9L130.5,215.2L130.4,216.1L129.8,217.2L127.7,218.2L126.3,221.4L128.1,225L131.3,237.9L132.1,240.1L134.7,240.1L136.9,239.1L139.1,240.9L141.7,240.8L143.6,242.3L145,244.1L145.2,246.5L145.1,249.1L146.5,254.2L147,256.7L148.1,259L149.9,259.6L151.4,260.5L151.1,262.1L150.6,263.7L150.7,267.2L150.6,270.1L149.6,271.5L148.9,273L150.4,275.9L148.8,277.1L146.2,275.6L145.4,276.9L145.4,278.4L144.4,279.4L143.6,279.7L143.7,279.5L143.9,279.2L142,280.1L141.2,281.9L141,283.2L140.5,284.4L137.8,285.8L137.2,287.1L136.9,288.4L135.3,289.5L133.7,290.4L133.2,291.7L133,293.3L131.8,296.4L131.4,299.8L132,301.2L132.5,302.5L131.6,303.7L130.3,304.3L128.4,304.4L126.8,304.9L125.9,306.4L125.3,308.1L126.9,308.5L127.5,309.6L126.1,310.5L124.2,310.9L123.3,312.2L122.8,313.7L120.9,316.9L119.6,320.4L119.3,324.8L119.5,329.2L124.2,354.5L124.5,362.1L122.3,361.2L120.5,362.4L119,362.2L118,361.1L115.5,361.4L113.2,362L110.1,361.9Z"><title>Puttalam</title></path>
+<path class="tb-map-district" data-district="LK-12" d="M112.9,401.7L114.1,398.7L114.5,397.2L114.4,395.7L114.4,395.7L108.4,374.1L109.2,370.9L109.1,372.9L109.6,374.1L110.3,375L110.9,376.2L112.1,380.5L112.7,381.5L113.5,381.5L113.7,380.3L114.1,379.7L114.4,379.7L114.4,379.7L114.5,379.7L114.4,375.8L114.4,375.8L114.1,374.1L113.5,372.7L112.9,372.3L111.2,371.9L110.5,371.4L110.4,371.2L110,370.3L110.2,369.3L110.6,368.3L110.9,367.4L110.1,361.9L113.2,362L115.5,361.4L118,361.1L119,362.2L120.5,362.4L122.3,361.2L124.5,362.1L127.2,361L132.1,357.2L135.1,357.1L138.6,359.6L142.3,358.5L145.4,356.3L148.9,355.6L150.1,356.9L150.4,358L151.1,359.1L154.3,362.7L156.5,364.3L156.7,366L155.5,367L155.1,371.4L153.5,373L151.5,374L151,377.6L152.5,380.8L155.6,380.1L158.3,380.9L157.3,383L155.5,384.3L153.9,388L153.2,391.8L155.1,397.9L155.1,399L154.7,400.1L152.4,400.9L149,400.5L146.5,401.7L144.5,403.7L144,406.1L143.8,408.6L141.1,408.8L138.9,408.5L137.4,407.9L135.9,407.1L134.5,405.7L132.7,404.7L130.6,404.8L128.4,405.3L122.1,403.4L120.9,403.9L119.9,404.4L117.7,403.9L115.6,402.8L112.9,401.7Z"><title>Gampaha</title></path>
+<path class="tb-map-district" data-district="LK-11" d="M119.3,434.1L114.6,421.9L112.9,412.2L112.7,411.3L112.7,402.1L112.9,401.7L115.6,402.8L117.7,403.9L119.9,404.4L120.9,403.9L122.1,403.4L128.4,405.3L130.6,404.8L132.7,404.7L134.5,405.7L135.9,407.1L137.4,407.9L138.9,408.5L141.1,408.8L143.8,408.6L144,406.1L144.5,403.7L146.5,401.7L149,400.5L152.4,400.9L154.7,400.1L157.5,400.3L159.7,401.4L160.1,403.7L158.4,405.3L158.6,406.5L158.6,407.8L157,409.8L155.6,412L155.1,413.7L154.4,415.3L157.5,418.6L154.8,421.1L151,420.2L146.9,422L147.7,425.7L145.3,425L143.6,421.2L143,420.8L142.2,420.7L140.6,422.5L138.6,423.5L137.2,422.9L135.8,423L130.9,427.2L129.5,427.9L128.1,428.2L124.4,429.6L118.5,425.9L118.4,428.1L119.2,430.4L119.6,432.1L119.6,433.7L119.5,433.7L119.3,434.1Z"><title>Colombo</title></path>
+<path class="tb-map-district is-recommended" data-district="LK-13" d="M129.7,468.8L129.2,466.6L128.9,466.4L128.4,466L127.8,465.5L127.4,464.8L127.6,464.1L128.2,463.9L128.8,464L128.9,464L129.2,464L128.2,457.2L128.1,456.7L125.5,449.9L119.3,434.1L119.5,433.7L119.6,433.7L119.6,432.1L119.2,430.4L118.4,428.1L118.5,425.9L124.4,429.6L128.1,428.2L129.5,427.9L130.9,427.2L135.8,423L137.2,422.9L138.6,423.5L140.6,422.5L142.2,420.7L143,420.8L143.6,421.2L145.3,425L147.7,425.7L146.9,422L151,420.2L154.8,421.1L155.2,423.7L157.4,429.6L157.2,431.6L158,434.1L159.2,436.6L163.1,440.4L163.9,444.1L165.3,445.4L167,446.1L169.9,448.7L171.7,452.2L169.8,453L170.5,455.2L175.8,462.7L180.4,470.7L175.9,471.8L171.4,474.5L169.1,475.6L169.1,478.3L170.1,481.1L169.8,483.6L167.8,482.1L165.9,480.2L162.1,477.3L158.3,477.6L154.8,479.6L149.3,478.5L147.2,477.1L145.2,475.3L142.7,474.2L140.3,473.7L135.7,471.5L135,470.4L134.1,469.5L132.8,470L132,470.6L131.3,469.9L130.6,469L129.7,468.8Z"><title>Kalutara</title></path>
+<path class="tb-map-district is-recommended" data-district="LK-31" d="M180.8,529.9L180,529.7L179.4,529.5L178.9,528.9L178.4,528.3L177.4,528L176.8,528.2L176.4,528.6L175.9,529L175.2,529L175,528.8L174.8,528.6L174,527.4L173.6,527.2L173.5,527.1L173.5,527.1L172.6,526.8L167.2,524.9L164.9,524.4L163.4,524.1L160.6,521.8L160,521.5L158.8,520.9L158.8,520.9L157.8,521.9L155.5,520L145.1,509L144.3,508.3L144.3,508.3L144.2,508.2L143.9,507.8L143.7,507.3L143.8,506.2L143.5,505.6L143,505.1L141.9,503.6L136,491.1L135.8,490L135.8,489.9L135.8,488.9L135.8,487.8L135.8,487.8L135.6,487.2L134.6,485L133.5,479L131.2,474.8L129.7,468.8L130.6,469L131.3,469.9L132,470.6L132.8,470L134.1,469.5L135,470.4L135.7,471.5L140.3,473.7L142.7,474.2L145.2,475.3L147.2,477.1L149.3,478.5L154.8,479.6L158.3,477.6L162.1,477.3L165.9,480.2L167.8,482.1L169.8,483.6L170.1,481.1L169.1,478.3L169.1,475.6L171.4,474.5L175.9,471.8L180.4,470.7L181.9,472.3L183.7,473.8L185.8,474.7L187.7,474.7L191.6,476.7L193.7,476.6L194.8,478.2L192.2,479L190.5,480.7L191.9,483L193.9,485L193.2,488.6L189.2,487.7L186.8,485.4L184.1,483.4L182,482.8L180,483.3L181.3,485.7L183.8,487.3L186.5,491.1L187.4,494.8L185.2,497.5L180.7,496.7L182.1,498.3L182.7,500.4L181.7,503L180.6,505.5L181.4,508L183.4,509.9L185.6,511.4L187.6,513.3L185.9,515.3L183.9,517.4L182.1,518.1L181.4,519.3L181.8,520.6L182.8,521.1L185,522.1L184.2,523.7L181.9,524.5L180.5,527L180.6,528.4L180.8,529.7L180.8,529.9Z"><title>Galle|Kāli</title></path>
+<path class="tb-map-district is-recommended" data-district="LK-32" d="M224.5,528.4L222.6,530.6L217.4,530.3L217.4,530.3L215.2,530.6L213.5,531.3L211.8,532.3L208.7,534.6L207.8,534.8L206.9,535L204.8,534.2L202.6,533L201.3,532.6L200.4,532.4L193.1,533.2L191,532.8L189.9,531.8L189.2,530.4L188.7,529.6L188.3,529L186.1,530.2L184.2,530.4L180.8,529.9L180.8,529.7L180.6,528.4L180.5,527L181.9,524.5L184.2,523.7L185,522.1L182.8,521.1L181.8,520.6L181.4,519.3L182.1,518.1L183.9,517.4L185.9,515.3L187.6,513.3L185.6,511.4L183.4,509.9L181.4,508L180.6,505.5L181.7,503L182.7,500.4L182.1,498.3L180.7,496.7L185.2,497.5L187.4,494.8L186.5,491.1L183.8,487.3L181.3,485.7L180,483.3L182,482.8L184.1,483.4L186.8,485.4L189.2,487.7L193.2,488.6L193.9,485L191.9,483L190.5,480.7L192.2,479L194.8,478.2L197.3,477.8L199.7,477.3L200.6,475.2L202.8,475.2L208.4,474.4L210.2,477.8L209.4,480.1L211.6,480.5L214.7,480L216.1,481.7L216,482.9L217.6,484.2L216.9,484.8L216.9,486.1L215.7,486.5L216,487.5L215.1,489.7L216,491.8L211.1,495.5L209.5,501L211.7,502.5L214.1,503.4L215.3,503.2L216,503.9L215.3,505.3L214.6,506.4L215,508.6L217.1,509.7L218.6,509.5L220,509.8L219.5,510.9L218.4,512L219.8,516.9L215.7,518.7L216,520.7L217.7,521.9L219,522L220,522.6L220,523.6L219.1,524.1L220.6,526.5L223.8,528L224.5,528.4Z"><title>Matara</title></path>
+<path class="tb-map-district is-recommended" data-district="LK-33" d="M349.1,459.9L345.2,466.1L341.2,470.1L333.9,475.3L331.5,476.1L328.2,477.8L304.7,496.4L300,498.9L284.7,504.4L284.7,504.4L284.5,502.6L284.5,502.4L283.6,501.7L283.5,501.7L283.3,501.8L282.6,502L282.1,503L281.8,505.2L281.2,506L280,506.3L278.6,506.9L275.8,508.6L273.1,509.8L259.9,512.7L253.5,514.9L246.4,516.2L243.2,517.4L241.3,520.1L237.9,519.5L235.8,520.3L234.6,520.7L229.7,524.4L224.8,528L224.5,528.4L223.8,528L220.6,526.5L219.1,524.1L220,523.6L220,522.6L219,522L217.7,521.9L216,520.7L215.7,518.7L219.8,516.9L218.4,512L219.5,510.9L220,509.8L218.6,509.5L217.1,509.7L215,508.6L214.6,506.4L215.3,505.3L216,503.9L215.3,503.2L214.1,503.4L211.7,502.5L209.5,501L211.1,495.5L216,491.8L215.1,489.7L216,487.5L215.7,486.5L216.9,486.1L224.2,487.5L233.5,490.9L235.9,491.2L238.3,490.7L240.8,490.4L242.7,491.9L244.2,493.7L248.8,494.6L251.5,495.5L252.1,493.2L250.9,490L248.6,487.4L251.7,485.3L254.9,483.6L258.5,482.4L261.3,480.3L260,477.5L260.7,474.6L262.3,474.6L264,474.4L265,472.9L265,471.3L266.6,472.4L267.8,471L270.9,471L274.1,471.4L276.3,472.1L277.2,474.5L278.5,474.7L279.8,474.6L281,473.8L282.6,473.6L285,476.7L286.9,480L290.1,481.3L293.6,479.4L294.8,478.2L296.7,477.4L300.4,476.4L308,473.4L309.4,472.4L309.7,472.8L310.8,473L314.2,471.7L317.7,472.5L319.4,469.8L319.4,468.7L319.3,467.7L319.9,466.9L320.4,466L319.8,464.3L319.7,462.1L322.2,460.1L325.2,458.7L327.5,456.5L330.2,454.4L333.6,453.8L335.9,451.1L339.7,455.8L341.1,455.9L342.8,456.2L344.9,458.6L347.9,459.5L349.1,459.9Z"><title>Hambantota</title></path>
+<path class="tb-map-district" data-district="LK-52" d="M356.4,338.2L356.5,338.7L357.6,338.9L358.6,337.6L359.4,337.6L359.4,337.6L360.4,342.8L360.3,344.7L360.3,344.7L361.2,344.7L361.2,344.6L361.3,342.9L361.6,341.1L362.2,339.6L362.9,338.5L362.9,337.6L362.9,337.4L362.6,336.6L362.8,336.2L363.5,336.5L364.7,337.6L365.1,338.6L365.3,341.3L367.3,344.5L370.5,355.4L369.9,385.5L370.2,387.5L371.5,392L371.7,394.7L371,399.8L365.1,420.1L364.8,422.2L364.7,424.9L364.2,427.3L362.4,430.8L362,432.4L361.3,434.6L358.8,438.5L357.7,440.3L358.5,443.4L357.1,447.1L349.1,459.9L347.9,459.5L344.9,458.6L342.8,456.2L341.1,455.9L339.7,455.8L335.9,451.1L339.2,404.2L338.6,401.6L337,399.5L337,397L336.1,394.5L336.7,392L337,389.6L333.2,387.3L328.7,386.2L328.1,385.6L327.3,385.1L326.3,385.1L325.3,384.6L324.3,382.9L323.8,380.9L322.2,377.9L323.7,373.9L326.3,370.8L328.4,369.2L325.6,365.3L325.2,362.6L323.5,359.5L320.7,357.1L320.2,354.6L320.3,351.5L318.8,344.8L319.1,343.1L318.2,342.9L317.4,342.4L319.3,339.5L316.8,338.8L313.7,340.5L312.1,341.1L310.7,341.7L310.3,342.9L309.4,344.3L307.6,344.7L306.3,344.8L306.4,346.5L307.1,348L307.2,349.5L306.6,350.8L305.7,351.8L305.2,352.7L302.6,354.2L299.4,354L299.5,358.9L300.1,363.7L297.8,365.4L295.2,366.3L294.1,364.3L293.1,361.8L292.6,359.5L291.5,357.2L290.6,355.7L290.1,354.6L288.5,354.3L287.4,354.5L285.5,352.6L284.1,349.6L283.3,344L282.8,342.4L282.4,340.8L282.8,339.7L283.5,338.4L284.8,332.2L284.3,325.8L278.7,324.5L272.5,328L269.8,330.5L268.2,331.1L267,331.4L264.7,332.2L261.5,327L260.5,323.9L260.4,321.8L259.5,320L257.6,318.8L257.3,318.5L258.5,312.4L258.2,310L257.3,307.1L257.4,305L259.8,304.9L264.5,304.5L266.8,304.1L271.4,305.9L275.2,309.6L281.3,311.5L284.3,313.3L286.8,313.6L287.1,312.2L287.7,310.7L288.5,309.9L289.2,308.5L288.8,305.5L289.4,302.6L292.8,303.3L296.9,303.1L300.3,304.2L304.6,310.5L307.4,313.2L311.3,314.3L315.3,315L315.1,318.9L313.9,322.6L314.1,324.7L315.3,326.6L319.3,329L321.4,331.1L329.7,332.6L338.2,331.7L341.2,330L341.2,333.2L342.2,336.3L342.6,343.6L343.5,345.7L347.9,341.3L350.5,339.2L354,338.6L356.4,338.2Z"><title>Amparai|Ampara</title></path>
+<path class="tb-map-district" data-district="LK-51" d="M311.6,236.7L311.6,236.7L312,238.1L314.7,247L315.7,252.8L313.4,256L313.4,256L312.1,250.7L311.9,250L310,244.7L309,244.7L308.9,248.7L309,250L308.9,249.9L308.8,250.3L308.8,250.3L308.8,251L309,251.7L309.4,252.2L310.5,252.6L310.5,252.6L310.7,253L311.8,255.6L314,257.3L314,257.3L316.1,257.1L316.9,254.4L317.7,254.4L318.5,255.8L318.7,256.2L319.7,260.8L320.8,262.6L322.2,264.2L323.1,265.7L324.7,269.3L325.3,268.7L326.1,268.1L326.5,267.5L327,268.7L326.5,269.3L326.8,269.8L327,270.1L327.1,270.1L327.2,270.4L327.3,271L327.3,271L327.9,270.4L329.2,269.8L329.9,269.3L329.9,269.3L330.2,270L330.5,270.9L330.3,271.9L329.8,273L329.9,273.8L329.9,274.5L330.8,276.3L332.3,277.5L333.4,278.2L334.3,279.8L333.7,279.8L333.4,280L333,280.3L332.8,280.4L332.5,280.6L332.2,282L331.8,283.4L333.3,287.7L334.1,288.7L335.9,290.8L335.9,290.8L338.6,290.3L339.5,290.3L340.4,292.9L341.4,294.6L341.7,295.1L347.1,300.8L348.9,303.6L349.2,306.1L346.4,307L346.4,307L345.1,306.1L342,302.1L340.3,300.7L338.2,299.9L338.2,299.9L338,299.9L336.5,300.1L335.2,301.4L334.3,304.3L335.8,304.9L337.3,305.2L338.5,304.7L339.5,303.4L341,303.9L342.3,304.6L342.8,305.2L343.1,305.6L342.9,307L344.6,308.5L346.3,310.1L347.6,311.6L349,313.9L349,314L348.4,314.7L348.2,315.4L348.4,316.3L349,317.5L349.8,316.6L349.3,314.8L349.3,314.8L350.8,315.3L353.8,317.5L354.5,318.6L356.8,324.5L356.7,324.8L355.9,328L356,328.4L356.1,328.4L356.7,329.7L356.8,330.2L356.3,331L355.4,331.7L354.8,332.5L355.5,333.7L356.1,334.5L356.3,335.1L356.4,335.2L356.7,335.9L357.7,336.8L356.3,337.7L356.4,338.2L354,338.6L350.5,339.2L347.9,341.3L343.5,345.7L342.6,343.6L342.2,336.3L341.2,333.2L341.2,330L338.2,331.7L329.7,332.6L321.4,331.1L319.3,329L315.3,326.6L314.1,324.7L313.9,322.6L315.1,318.9L315.3,315L311.3,314.3L307.4,313.2L304.6,310.5L300.3,304.2L296.9,303.1L292.8,303.3L289.4,302.6L287.6,292.7L288.7,282.9L289.6,279.1L292.5,277.2L296.1,276.7L300.7,277.3L301.9,277.2L300.8,272.5L298.7,267.8L297.8,263.1L298.8,242.9L298.1,236.3L300.2,235.5L311.6,236.7ZM352.5,312.7L352.2,311.3L351.7,310.3L351.1,309L350.7,307.8L350.8,306.4L351.2,305.2L351.3,304L350.7,302.5L350.7,302.5L352.4,304.1L353.9,307.8L355.1,309.5L355.3,310.2L356.5,313.4L359.6,318.3L361,320.6L363.2,331.8L363.2,331.8L363.1,334.3L361.2,335.9L359.4,334.5L358.9,333.9L358.6,333.6L358.5,333L358.4,332.4L358.5,332.1L359,324L358.6,321.3L357.2,320.1L356.7,318.9L352.5,312.7Z"><title>Batticaloa</title></path>
+<path class="tb-map-district" data-district="LK-91" d="M249.7,437.2L247.6,440.4L246.3,443.7L243.9,446.5L242.7,449.3L241.5,454.9L239.1,458.3L237.2,461.9L237.6,464L238.4,466.1L238.5,474L239.9,476.7L241.7,479.1L244.1,480.4L246.4,482.1L247.6,484.4L248.6,487.4L250.9,490L252.1,493.2L251.5,495.5L248.8,494.6L244.2,493.7L242.7,491.9L240.8,490.4L238.3,490.7L235.9,491.2L233.5,490.9L224.2,487.5L216.9,486.1L216.9,484.8L217.6,484.2L216,482.9L216.1,481.7L214.7,480L211.6,480.5L209.4,480.1L210.2,477.8L208.4,474.4L202.8,475.2L200.6,475.2L199.7,477.3L197.3,477.8L194.8,478.2L193.7,476.6L191.6,476.7L187.7,474.7L185.8,474.7L183.7,473.8L181.9,472.3L180.4,470.7L175.8,462.7L170.5,455.2L169.8,453L171.7,452.2L169.9,448.7L167,446.1L165.3,445.4L163.9,444.1L163.1,440.4L159.2,436.6L158,434.1L157.2,431.6L157.4,429.6L155.2,423.7L154.8,421.1L157.5,418.6L154.4,415.3L155.1,413.7L155.6,412L157,409.8L158.6,407.8L160.6,406.9L165.8,412.2L167.4,414.3L169.4,415.8L170.3,415.3L171.6,415L172.5,416.1L173.1,417.3L176.2,418.1L180.1,415.9L181.7,415.7L183.6,415.8L186.3,417.3L189.8,418.5L192.3,418.9L194.9,418.8L194.8,420.9L195.6,421.8L194.7,422.7L194.2,424L196.8,426L199.9,426.3L206.5,427.8L213.5,428.7L216.1,428.3L219.3,428L223.5,428.2L227.4,427.6L234.6,423.9L235,428.6L235.9,428.1L236.8,427.7L238.6,429.6L240.8,430.3L240.5,431.5L240,432.5L239.6,433L236.1,434.6L235.5,436.3L236.9,438.4L238.8,440L241.7,440.5L244.7,439.3L247.3,437.3L249.7,437.2Z"><title>Ratnapura|Irattiṉapuri</title></path>
+<path class="tb-map-district" data-district="LK-82" d="M248.6,487.4L247.6,484.4L246.4,482.1L244.1,480.4L241.7,479.1L239.9,476.7L238.5,474L238.4,466.1L237.6,464L237.2,461.9L239.1,458.3L241.5,454.9L242.7,449.3L243.9,446.5L246.3,443.7L247.6,440.4L249.7,437.2L251.2,437.3L252.1,438.8L252.7,441L253.7,441.6L254.7,441.8L255.9,444.4L256.8,447.2L257.7,447.7L258.5,448.2L259.1,452.2L260.6,454.1L261.7,455.8L262.2,452.4L263.9,449.6L265.3,450.5L266.7,451.2L267.1,448.2L269.7,447.2L267.8,444.2L266.6,440.7L266.6,438.7L266.9,436.8L268.8,433.9L268.6,431.6L266.4,431L265.9,429.4L267,427.1L266.7,424.3L267,421.6L271.3,421.2L272.4,419.1L276.1,418L273,413.6L275.7,412.1L279,411.2L280.6,409.9L281.8,408.3L282.4,407.3L283.2,406.5L284.4,407.1L286.1,406.7L286.7,404.8L287.1,402.9L287.9,401.5L288.6,400.1L289.1,396.6L289.7,394.3L289.7,391.9L289.3,390.1L288.7,388.4L287.7,387.3L287,386.7L285.7,384.9L281,386.1L279.5,384.6L278.2,381.9L276.3,380L274.7,378L275.1,375.4L276.6,373.1L278.7,373.4L280.4,375.3L282.5,374.4L283.7,372.4L287.2,368L288.2,365.6L288.1,363L293.1,361.8L294.1,364.3L295.2,366.3L297.8,365.4L300.1,363.7L299.5,358.9L299.4,354L302.6,354.2L305.2,352.7L305.7,351.8L306.6,350.8L307.2,349.5L307.1,348L306.4,346.5L306.3,344.8L307.6,344.7L309.4,344.3L310.3,342.9L310.7,341.7L312.1,341.1L313.7,340.5L316.8,338.8L319.3,339.5L317.4,342.4L318.2,342.9L319.1,343.1L318.8,344.8L320.3,351.5L320.2,354.6L320.7,357.1L323.5,359.5L325.2,362.6L325.6,365.3L328.4,369.2L326.3,370.8L323.7,373.9L322.2,377.9L323.8,380.9L324.3,382.9L325.3,384.6L326.3,385.1L327.3,385.1L328.1,385.6L328.7,386.2L333.2,387.3L337,389.6L336.7,392L336.1,394.5L337,397L337,399.5L338.6,401.6L339.2,404.2L335.9,451.1L333.6,453.8L330.2,454.4L327.5,456.5L325.2,458.7L322.2,460.1L319.7,462.1L319.8,464.3L320.4,466L319.9,466.9L319.3,467.7L319.4,468.7L319.4,469.8L317.7,472.5L314.2,471.7L310.8,473L309.7,472.8L309.4,472.4L308,473.4L300.4,476.4L296.7,477.4L294.8,478.2L293.6,479.4L290.1,481.3L286.9,480L285,476.7L282.6,473.6L281,473.8L279.8,474.6L278.5,474.7L277.2,474.5L276.3,472.1L274.1,471.4L270.9,471L267.8,471L266.6,472.4L265,471.3L265,472.9L264,474.4L262.3,474.6L260.7,474.6L260,477.5L261.3,480.3L258.5,482.4L254.9,483.6L251.7,485.3L248.6,487.4Z"><title>Monaragala|Moneragala</title></path>
+<path class="tb-map-district" data-district="LK-92" d="M169.4,415.8L167.4,414.3L165.8,412.2L160.6,406.9L158.6,407.8L158.6,406.5L158.4,405.3L160.1,403.7L159.7,401.4L157.5,400.3L154.7,400.1L155.1,399L155.1,397.9L153.2,391.8L153.9,388L155.5,384.3L157.3,383L158.3,380.9L155.6,380.1L152.5,380.8L151,377.6L151.5,374L153.5,373L155.1,371.4L155.5,367L156.7,366L156.5,364.3L159.1,362.8L161.7,360.5L164.5,358.4L167.5,357.1L173.7,355.7L175,355.6L175.9,354.4L176.4,352.9L176.2,350.2L176.7,347.8L179.5,346.7L182.5,347.1L184.3,349L185.5,351.5L187.1,355.4L192.5,360.2L192.3,362.7L193.4,363.5L196.6,365.3L198.2,367.1L197.9,369.4L197.9,371.3L199.7,373.1L201.2,375L200.5,376.7L199.5,378.2L198.1,378.6L196.7,378.6L194.7,380.8L190.3,381.5L188.9,382.9L190.8,387.5L191.7,389.1L190.8,391.1L190.7,393.6L190.9,394L191.3,394.1L190.2,395.9L188.5,397.5L187.5,397.8L186.8,398.8L187.5,399.7L188.3,400.6L187.4,405.3L188.5,409L192.2,410.2L195.1,412.4L196.1,415.8L196.3,417.5L194.9,418.8L192.3,418.9L189.8,418.5L186.3,417.3L183.6,415.8L181.7,415.7L180.1,415.9L176.2,418.1L173.1,417.3L172.5,416.1L171.6,415L170.3,415.3L169.4,415.8Z"><title>Kegalla|Kægalla|Kekālai</title></path>
+<path class="tb-map-district is-recommended" data-district="LK-81" d="M293.1,361.8L288.1,363L288.2,365.6L287.2,368L283.7,372.4L282.5,374.4L280.4,375.3L278.7,373.4L276.6,373.1L275.1,375.4L274.7,378L276.3,380L278.2,381.9L279.5,384.6L281,386.1L285.7,384.9L287,386.7L287.7,387.3L288.7,388.4L289.3,390.1L289.7,391.9L289.7,394.3L289.1,396.6L288.6,400.1L287.9,401.5L287.1,402.9L286.7,404.8L286.1,406.7L284.4,407.1L283.2,406.5L282.4,407.3L281.8,408.3L280.6,409.9L279,411.2L275.7,412.1L273,413.6L276.1,418L272.4,419.1L271.3,421.2L267,421.6L266.7,424.3L267,427.1L265.9,429.4L266.4,431L268.6,431.6L268.8,433.9L266.9,436.8L266.6,438.7L266.6,440.7L267.8,444.2L269.7,447.2L267.1,448.2L266.7,451.2L265.3,450.5L263.9,449.6L262.2,452.4L261.7,455.8L260.6,454.1L259.1,452.2L258.5,448.2L257.7,447.7L256.8,447.2L255.9,444.4L254.7,441.8L253.7,441.6L252.7,441L252.1,438.8L251.2,437.3L249.7,437.2L247.3,437.3L244.7,439.3L241.7,440.5L238.8,440L236.9,438.4L235.5,436.3L236.1,434.6L239.6,433L240,432.5L240.5,431.5L240.8,430.3L238.6,429.6L236.8,427.7L235.9,428.1L235,428.6L234.6,423.9L237,423.3L238.3,421.4L237.1,420.8L236,420.1L237.8,417L237.3,416.2L236.7,415.4L236,413.4L235.1,411.6L231.1,409.6L230.9,407.5L233.2,407.4L235.6,407.6L237.3,405.6L237.9,403.1L239.9,401.2L242.2,400.1L247,399.1L249.8,394.9L250.4,392.4L251.6,390.1L252.6,389.2L253.4,388.1L253.9,387.2L253.7,386.3L253,384L253.6,382.8L254.5,381.8L254,381.1L253.4,380.4L253.2,379.3L253.4,378.2L252.5,375L252.6,372.7L254.2,371.7L256.9,370.9L260.3,367.7L260.6,363.6L257.8,354.3L256.7,335L256,324.5L257.3,318.5L257.6,318.8L259.5,320L260.4,321.8L260.5,323.9L261.5,327L264.7,332.2L267,331.4L268.2,331.1L269.8,330.5L272.5,328L278.7,324.5L284.3,325.8L284.8,332.2L283.5,338.4L282.8,339.7L282.4,340.8L282.8,342.4L283.3,344L284.1,349.6L285.5,352.6L287.4,354.5L288.5,354.3L290.1,354.6L290.6,355.7L291.5,357.2L292.6,359.5L293.1,361.8Z"><title>Badulla</title></path>
+<path class="tb-map-district" data-district="LK-22" d="M227.9,267.6L229,268.7L230.7,270.7L230.7,273L231.4,273.7L232.4,274.1L233.3,273.6L233.3,272.8L234.8,272L236.3,272.5L238.3,272.9L240.2,274L236.4,278L235.1,284L234.8,287L233.6,292.1L233.1,293.1L232.9,294L229.2,294.8L228.4,298.3L230.1,306.1L229.8,308.6L231.1,310.4L234.4,311.1L237.6,309.8L240.1,307.5L241.2,309L243.2,310.2L243.7,308L244,305.7L250.8,306.2L257.4,305L257.3,307.1L258.2,310L258.5,312.4L257.3,318.5L256,324.5L256.7,335L252.6,334.5L250.1,334.9L248.7,337.3L247.9,338L246.9,338.5L245.4,336.6L243.3,337.6L238.1,337.6L234.1,340.9L230.4,341.5L225.7,337.6L223.8,336.8L222.1,337.9L221.3,339.9L221.7,344.6L219,347.6L214.4,347.3L206.3,342.2L203.7,338.7L203.8,337.3L204.5,336.4L204.7,334.8L204.4,333.2L203.7,331.9L203,330.6L201.7,328L202,325.3L203.8,323.7L204.3,322.6L204.2,321.4L204.6,319.9L204.6,318.4L202.3,316.1L201.6,312.2L201.3,307.9L200.6,307L200.2,306.6L200.1,304.4L199.2,302.2L198,300.1L197.1,298.1L196.1,297.9L195,297.2L194.7,295L195.3,292.9L198,290.9L202.2,289.3L204.5,286.6L206.5,286.7L208,287.7L209.9,286.4L210.9,284.8L211.7,284.2L212.6,283.7L212.5,282.8L212.2,282.2L213.8,280.5L215,278.7L215,276.3L215.7,274.3L217,274.3L217.9,274.5L218.7,274L221.1,271.4L222.8,269.9L225.2,268.7L227.9,267.6Z"><title>Matale</title></path>
+<path class="tb-map-district" data-district="LK-72" d="M232.4,274.1L231.4,273.7L230.7,273L230.7,270.7L229,268.7L227.9,267.6L228,264.3L230.5,260.8L228,258.8L228.2,254.3L229,249.3L230.9,244.5L231.9,239.1L233.8,234.2L238.8,233.3L244.4,233.3L246,232.3L246.6,230.1L247.5,227.8L249.2,226.1L251.1,225.5L252.5,227.7L254.6,228.5L256.5,230.1L257.1,232.7L258.7,234.3L264,233.8L273.6,236.1L275.9,236.1L278,237.3L280,238.9L282.3,240.1L283.9,239.9L284.8,241.2L285,242.9L284.9,244.5L285.4,246.9L284.7,248.5L283.2,249.5L283.7,249.8L284.3,250L287.5,249.3L289.3,245.1L290,243.9L290.8,240.5L291.6,239.8L292.6,239L293.4,237.5L294.6,236.3L296.2,236.3L298.1,236.3L298.8,242.9L297.8,263.1L298.7,267.8L300.8,272.5L301.9,277.2L300.7,277.3L296.1,276.7L292.5,277.2L289.6,279.1L288.7,282.9L287.6,292.7L289.4,302.6L288.8,305.5L289.2,308.5L288.5,309.9L287.7,310.7L287.1,312.2L286.8,313.6L284.3,313.3L281.3,311.5L275.2,309.6L271.4,305.9L266.8,304.1L264.5,304.5L259.8,304.9L257.4,305L250.8,306.2L244,305.7L243.7,308L243.2,310.2L241.2,309L240.1,307.5L237.6,309.8L234.4,311.1L231.1,310.4L229.8,308.6L230.1,306.1L228.4,298.3L229.2,294.8L232.9,294L233.1,293.1L233.6,292.1L234.8,287L235.1,284L236.4,278L240.2,274L238.3,272.9L236.3,272.5L234.8,272L233.3,272.8L233.3,273.6L232.4,274.1Z"><title>Polonnaruwa</title></path>
+<path class="tb-map-district" data-district="LK-61" d="M185.5,351.5L184.3,349L182.5,347.1L179.5,346.7L176.7,347.8L176.2,350.2L176.4,352.9L175.9,354.4L175,355.6L173.7,355.7L167.5,357.1L164.5,358.4L161.7,360.5L159.1,362.8L156.5,364.3L154.3,362.7L151.1,359.1L150.4,358L150.1,356.9L148.9,355.6L145.4,356.3L142.3,358.5L138.6,359.6L135.1,357.1L132.1,357.2L127.2,361L124.5,362.1L124.2,354.5L119.5,329.2L119.3,324.8L119.6,320.4L120.9,316.9L122.8,313.7L123.3,312.2L124.2,310.9L126.1,310.5L127.5,309.6L126.9,308.5L125.3,308.1L125.9,306.4L126.8,304.9L128.4,304.4L130.3,304.3L131.6,303.7L132.5,302.5L132,301.2L131.4,299.8L131.8,296.4L133,293.3L133.2,291.7L133.7,290.4L135.3,289.5L136.9,288.4L137.2,287.1L137.8,285.8L140.5,284.4L141,283.2L141.2,281.9L142,280.1L143.9,279.2L143.7,279.5L143.6,279.7L144.4,279.4L145.4,278.4L145.4,276.9L146.2,275.6L148.8,277.1L150.4,275.9L148.9,273L149.6,271.5L150.6,270.1L150.7,267.2L150.6,263.7L151.1,262.1L151.4,260.5L149.9,259.6L148.1,259L147,256.7L146.5,254.2L145.1,249.1L145.2,246.5L145,244.1L147.7,245.6L159.4,251L161.9,251.6L164.3,252.6L166.2,254L168.6,254.3L172.8,255.9L176.6,259L178.7,261.1L181,262.6L183.3,262.5L185.3,264L185.3,265.7L185.1,267.3L185.4,270L185.3,272.3L185.5,274.6L187.3,275.3L189.3,275.4L190.4,277.2L190.7,279.4L191.9,282.3L192.5,285.3L192,289.8L195.3,292.9L194.7,295L195,297.2L196.1,297.9L197.1,298.1L198,300.1L199.2,302.2L200.1,304.4L200.2,306.6L200.6,307L201.3,307.9L201.6,312.2L202.3,316.1L204.6,318.4L204.6,319.9L204.2,321.4L204.3,322.6L203.8,323.7L202,325.3L201.7,328L203,330.6L203.7,331.9L204.4,333.2L204.7,334.8L204.5,336.4L203.8,337.3L203.7,338.7L202.2,339.4L200.7,339.7L201.7,341.4L202.5,343.1L201.1,343.8L199.3,343.4L197.4,344.5L197.6,345.9L197.4,347.2L195.2,347.1L193.3,345.7L191.5,345.7L191.1,348.2L190.5,348.9L190.1,349.7L190.2,350.5L190.4,351.1L188.1,351.8L185.5,351.5Z"><title>Kurunegala</title></path>
+<path class="tb-map-district" data-district="LK-71" d="M249.2,226.1L247.5,227.8L246.6,230.1L246,232.3L244.4,233.3L238.8,233.3L233.8,234.2L231.9,239.1L230.9,244.5L229,249.3L228.2,254.3L228,258.8L230.5,260.8L228,264.3L227.9,267.6L225.2,268.7L222.8,269.9L221.1,271.4L218.7,274L217.9,274.5L217,274.3L215.7,274.3L215,276.3L215,278.7L213.8,280.5L212.2,282.2L212.5,282.8L212.6,283.7L211.7,284.2L210.9,284.8L209.9,286.4L208,287.7L206.5,286.7L204.5,286.6L202.2,289.3L198,290.9L195.3,292.9L192,289.8L192.5,285.3L191.9,282.3L190.7,279.4L190.4,277.2L189.3,275.4L187.3,275.3L185.5,274.6L185.3,272.3L185.4,270L185.1,267.3L185.3,265.7L185.3,264L183.3,262.5L181,262.6L178.7,261.1L176.6,259L172.8,255.9L168.6,254.3L166.2,254L164.3,252.6L161.9,251.6L159.4,251L147.7,245.6L145,244.1L143.6,242.3L141.7,240.8L139.1,240.9L136.9,239.1L134.7,240.1L132.1,240.1L131.3,237.9L128.1,225L126.3,221.4L127.7,218.2L129.8,217.2L130.4,216.1L130.5,215.2L134.5,211.9L136.8,207L136.1,201.7L137.1,202.3L138.4,202.4L138.6,190.5L137.6,183L143.3,185.3L149.5,185.4L161.8,182.1L161.9,186.3L163.2,189.9L165.1,190.5L167,191.4L167.8,193L168.3,194.7L169.6,197.4L172.3,198.9L173.6,199.2L174.8,199.3L176.8,195.8L179,194.8L181.4,189.3L186.4,182.8L190.2,181L192.6,182.3L194.7,183.8L198.8,183.8L202.2,181.2L205.4,178.3L208.1,175.1L209.7,172.7L211.4,170.5L214.5,168.1L213.4,164.8L211.1,161.8L207.8,160.7L207.5,157.9L217,157.5L220.6,155L224,154L227.5,153.3L231,151.9L234.8,152L238,153.8L243.5,157.7L245.5,159.8L246.5,161.2L247.7,162.1L246.2,165.4L244.1,168.6L244.1,174.1L246.5,179.2L247.5,181.9L245.5,186.5L245.6,189.1L246.7,190.3L248,191.6L248.6,194.7L251.9,199.7L253.7,204L254.8,205.4L256.3,206.5L257.1,208.5L256.1,210.4L254.3,211.6L252.7,213.1L252.2,214.6L251.9,216.3L249.2,226.1Z"><title>Anuradhapura</title></path>
+<path class="tb-map-district is-recommended" data-district="LK-23" d="M213.5,428.7L206.5,427.8L199.9,426.3L196.8,426L194.2,424L194.7,422.7L195.6,421.8L194.8,420.9L194.9,418.8L196.3,417.5L196.1,415.8L195.1,412.4L192.2,410.2L188.5,409L187.4,405.3L188.3,400.6L187.5,399.7L186.8,398.8L187.5,397.8L188.5,397.5L190.2,395.9L191.3,394.1L190.9,394L190.7,393.6L194.4,393.9L200.1,402.4L203.8,404.6L206.5,401.7L208,397.4L206.5,395.3L204.6,393.5L202.4,389.4L201.4,389L200.4,389.3L203.2,387L207.8,387.6L210.4,387L214.1,384.4L216.5,384.4L218.7,385L226.9,375.3L229.5,370.9L228.3,366.1L227.9,362.4L230.1,364.4L231.9,366.8L233.2,367.3L234.3,367.4L237.2,372L241.9,372.4L247.3,371.6L252.6,372.7L252.5,375L253.4,378.2L253.2,379.3L253.4,380.4L254,381.1L254.5,381.8L253.6,382.8L253,384L253.7,386.3L253.9,387.2L253.4,388.1L252.6,389.2L251.6,390.1L250.4,392.4L249.8,394.9L247,399.1L242.2,400.1L239.9,401.2L237.9,403.1L237.3,405.6L235.6,407.6L233.2,407.4L230.9,407.5L231.1,409.6L235.1,411.6L236,413.4L236.7,415.4L237.3,416.2L237.8,417L236,420.1L237.1,420.8L238.3,421.4L237,423.3L234.6,423.9L227.4,427.6L223.5,428.2L219.3,428L216.1,428.3L213.5,428.7Z"><title>Nuvara Eliya|Nuwara Eliya|Nuvarĕliyā</title></path>
+<path class="tb-map-district" data-district="LK-44" d="M227.5,153.3L224,154L220.6,155L217,157.5L207.5,157.9L207.8,160.7L211.1,161.8L213.4,164.8L214.5,168.1L211.4,170.5L209.7,172.7L208.1,175.1L205.4,178.3L202.2,181.2L198.8,183.8L194.7,183.8L192.6,182.3L190.2,181L186.4,182.8L181.4,189.3L179,194.8L176.8,195.8L174.8,199.3L173.6,199.2L172.3,198.9L169.6,197.4L168.3,194.7L167.8,193L167,191.4L165.1,190.5L163.2,189.9L161.9,186.3L161.8,182.1L157,175.9L154,173.6L154,172L154.5,170.1L157.8,169.7L159.7,165.4L163.2,163.5L167.8,164L175,163.1L181.8,160.6L182.4,156.1L180.5,151.2L178.5,148.1L175.1,146.4L181,142.7L184.5,139.9L186.8,136.4L186.6,134.3L186.2,132.1L186.2,130.9L186,129.9L184.2,129.6L183.2,128.3L183.5,126.4L185.8,126.2L188.3,126.3L192.6,126.2L195.8,128.2L197.8,131.1L200.9,129.7L203,127.8L204.3,127.2L205.5,126.5L205.7,125.9L206,125.2L210.2,125.1L214.1,126.6L214.6,130.7L218,131.1L219.4,133.7L218.2,135.5L218,137.2L220,136.7L221.8,135.5L225.8,136.1L229.9,138.6L231.4,140.6L229.1,149.3L228,151.1L227.5,153.3Z"><title>Vavuniya</title></path>
+<path class="tb-map-district" data-district="LK-21" d="M190.7,393.6L190.8,391.1L191.7,389.1L190.8,387.5L188.9,382.9L190.3,381.5L194.7,380.8L196.7,378.6L198.1,378.6L199.5,378.2L200.5,376.7L201.2,375L199.7,373.1L197.9,371.3L197.9,369.4L198.2,367.1L196.6,365.3L193.4,363.5L192.3,362.7L192.5,360.2L187.1,355.4L185.5,351.5L188.1,351.8L190.4,351.1L190.2,350.5L190.1,349.7L190.5,348.9L191.1,348.2L191.5,345.7L193.3,345.7L195.2,347.1L197.4,347.2L197.6,345.9L197.4,344.5L199.3,343.4L201.1,343.8L202.5,343.1L201.7,341.4L200.7,339.7L202.2,339.4L203.7,338.7L206.3,342.2L214.4,347.3L219,347.6L221.7,344.6L221.3,339.9L222.1,337.9L223.8,336.8L225.7,337.6L230.4,341.5L234.1,340.9L238.1,337.6L243.3,337.6L245.4,336.6L246.9,338.5L247.9,338L248.7,337.3L250.1,334.9L252.6,334.5L256.7,335L257.8,354.3L260.6,363.6L260.3,367.7L256.9,370.9L254.2,371.7L252.6,372.7L247.3,371.6L241.9,372.4L237.2,372L234.3,367.4L233.2,367.3L231.9,366.8L230.1,364.4L227.9,362.4L228.3,366.1L229.5,370.9L226.9,375.3L218.7,385L216.5,384.4L214.1,384.4L210.4,387L207.8,387.6L203.2,387L200.4,389.3L201.4,389L202.4,389.4L204.6,393.5L206.5,395.3L208,397.4L206.5,401.7L203.8,404.6L200.1,402.4L194.4,393.9L190.7,393.6Z"><title>Maha Nuwara|Kandy|Kandi</title></path></g>
+          <g data-season-pins><g class="tb-map-pin" transform="translate(159.5 521.8)"><title>Galle Fort</title><circle class="tb-map-pin-halo" r="12"/><circle class="tb-map-pin-dot" r="8.5"/><text y=".3" dominant-baseline="central" text-anchor="middle">1</text></g><g class="tb-map-pin" transform="translate(189.7 531.9)"><title>Mirissa</title><circle class="tb-map-pin-halo" r="12"/><circle class="tb-map-pin-dot" r="8.5"/><text y=".3" dominant-baseline="central" text-anchor="middle">2</text></g><g class="tb-map-pin" transform="translate(264.6 413.2)"><title>Ella</title><circle class="tb-map-pin-halo" r="12"/><circle class="tb-map-pin-dot" r="8.5"/><text y=".3" dominant-baseline="central" text-anchor="middle">3</text></g><g class="tb-map-pin" transform="translate(311.2 477.2)"><title>Yala National Park</title><circle class="tb-map-pin-halo" r="12"/><circle class="tb-map-pin-dot" r="8.5"/><text y=".3" dominant-baseline="central" text-anchor="middle">4</text></g></g>
+        </svg>
+        <div class="tb-season-legend"><span><i class="tb-legend-area"></i>Recommended areas</span><span><i class="tb-legend-pin"></i>Suggested stops</span></div>
+        <a class="tb-season-map-credit" href="https://github.com/BenPortner/geojson-atlas" target="_blank" rel="noopener">Map data: Natural Earth (CC0)</a>
+      </div>
+      <div class="tb-season-controls">
+        <h3>Explore Sri Lanka <em>by month.</em></h3>
+        <p>Choose when you want to travel.</p>
+        <div class="tb-month-grid" role="group" aria-label="Choose travel month"><button type="button" data-season-month="0" aria-label="January" aria-pressed="true">Jan</button>
+<button type="button" data-season-month="1" aria-label="February" aria-pressed="false">Feb</button>
+<button type="button" data-season-month="2" aria-label="March" aria-pressed="false">Mar</button>
+<button type="button" data-season-month="3" aria-label="April" aria-pressed="false">Apr</button>
+<button type="button" data-season-month="4" aria-label="May" aria-pressed="false">May</button>
+<button type="button" data-season-month="5" aria-label="June" aria-pressed="false">Jun</button>
+<button type="button" data-season-month="6" aria-label="July" aria-pressed="false">Jul</button>
+<button type="button" data-season-month="7" aria-label="August" aria-pressed="false">Aug</button>
+<button type="button" data-season-month="8" aria-label="September" aria-pressed="false">Sep</button>
+<button type="button" data-season-month="9" aria-label="October" aria-pressed="false">Oct</button>
+<button type="button" data-season-month="10" aria-label="November" aria-pressed="false">Nov</button>
+<button type="button" data-season-month="11" aria-label="December" aria-pressed="false">Dec</button></div>
+      </div>
+      <div class="tb-season-details" aria-live="polite">
+        <div class="tb-season-heading"><span data-season-label>January · Northeast monsoon</span><h3 data-season-title>South coast & hill country</h3><p data-season-summary>A classic month for the south and west coasts, with tea-country scenery and a dry-zone safari as complementary experiences.</p></div>
+        <ul class="tb-season-destinations" data-season-destinations><li><span class="tb-season-number" aria-hidden="true">1</span><div><h4>Galle Fort</h4><p>Historic streets, oceanfront walks and boutique cafés.</p></div><span class="tb-season-region">South coast</span></li>
+<li><span class="tb-season-number" aria-hidden="true">2</span><div><h4>Mirissa</h4><p>Beach time and coastal scenery when sea conditions allow.</p></div><span class="tb-season-region">South coast</span></li>
+<li><span class="tb-season-number" aria-hidden="true">3</span><div><h4>Ella</h4><p>Tea-country scenery, rail journeys and gentle hikes.</p></div><span class="tb-season-region">Hill country</span></li>
+<li><span class="tb-season-number" aria-hidden="true">4</span><div><h4>Yala National Park</h4><p>Wildlife safari when park access and weather permit.</p></div><span class="tb-season-region">Southern dry zone</span></li></ul>
+        <p class="tb-season-note" data-season-note>North and east can still receive monsoon rain; check conditions before marine and wildlife activities.</p>
+        <div class="tb-season-foot"><a class="tb-season-action" href="plan-my-trip.html">Plan my private tour</a><small>Typical seasonal patterns, not a forecast. <a href="https://www.srilanka.travel/weather-in-sri-lanka" target="_blank" rel="noopener">Climate guide</a></small></div>
+      </div>
+    </div>
+  </div>
+</section>
+
 <section class="editorial section">
   <div class="container editorial__grid">
     <div class="editorial__copy">
@@ -125,265 +374,157 @@
 </section>
 
 
-<section class="section section--dark handpicked-section" data-handpicked>
-  <div class="handpicked-aura" aria-hidden="true"></div>
-  <div class="container handpicked-head">
-    <div class="section-head section-head--light">
-      <div>
-        <div class="eyebrow reveal">Handpicked journeys</div>
-        <h2 class="section-title reveal">Find your <em>rhythm.</em></h2>
-      </div>
-      <div class="handpicked-head__right reveal">
-        <p>Scroll down and the complete collection travels from right to left.</p>
-        <a class="button button--glass" href="tours.html">View all tours →</a>
-      </div>
+
+<section class="tb-guest-gallery" data-guest-gallery aria-labelledby="tb-guest-title">
+  <div class="container tb-guest-heading">
+    <div>
+      <div class="eyebrow">Travel moments</div>
+      <h2 class="section-title" id="tb-guest-title">Memories made <em>here.</em></h2>
+      <p>Real moments from journeys shared with our guests across Sri Lanka.</p>
+    </div>
+    <div class="tb-guest-controls">
+      <button class="tb-guest-arrow" type="button" data-guest-prev aria-label="Previous photos" aria-controls="tb-guest-scroll" disabled>←</button>
+      <button class="tb-guest-arrow" type="button" data-guest-next aria-label="Next photos" aria-controls="tb-guest-scroll">→</button>
     </div>
   </div>
-  <div class="handpicked-viewport">
-    <div class="handpicked-track" data-handpicked-track>
-      
-        <a class="handpicked-card" href="tours.html">
-          <div class="handpicked-card__media">
-            <img src="https://images.unsplash.com/photo-1782329556749-2fbda4ec1b2c?auto=format&fit=crop&fm=jpg&ixlib=rb-4.1.0&q=82&w=2200" alt="Adventure Tours" loading="lazy"/>
-            <div class="handpicked-card__shade"></div>
-            <div class="handpicked-card__top"><span>01</span><span>Adventure</span></div>
-          </div>
-          <div class="handpicked-card__body">
-            <div><h3>Adventure Tours</h3><p>Active days, outdoor experiences and changing landscapes.</p></div>
-            <span class="round-arrow">↗</span>
-          </div>
-        </a>
-        <a class="handpicked-card" href="tours.html">
-          <div class="handpicked-card__media">
-            <img src="https://images.unsplash.com/photo-1776359355863-ced034480487?auto=format&fit=crop&fm=jpg&ixlib=rb-4.1.0&q=82&w=2200" alt="Beach Tours" loading="lazy"/>
-            <div class="handpicked-card__shade"></div>
-            <div class="handpicked-card__top"><span>02</span><span>Beach</span></div>
-          </div>
-          <div class="handpicked-card__body">
-            <div><h3>Beach Tours</h3><p>Tropical coastlines, slow travel and private transfers.</p></div>
-            <span class="round-arrow">↗</span>
-          </div>
-        </a>
-        <a class="handpicked-card" href="tours.html">
-          <div class="handpicked-card__media">
-            <img src="https://images.unsplash.com/photo-1665849050430-5e8c16bacf7e?auto=format&fit=crop&fm=jpg&ixlib=rb-4.1.0&q=82&w=2200" alt="Buddhist Pilgrimage Tours" loading="lazy"/>
-            <div class="handpicked-card__shade"></div>
-            <div class="handpicked-card__top"><span>03</span><span>Pilgrimage</span></div>
-          </div>
-          <div class="handpicked-card__body">
-            <div><h3>Buddhist Pilgrimage Tours</h3><p>Sacred heritage and pilgrimage-focused private journeys.</p></div>
-            <span class="round-arrow">↗</span>
-          </div>
-        </a>
-        <a class="handpicked-card" href="tours.html">
-          <div class="handpicked-card__media">
-            <img src="https://images.unsplash.com/photo-1734279135096-2854a06faba8?auto=format&fit=crop&fm=jpg&ixlib=rb-4.1.0&q=82&w=2200" alt="Educational Tours" loading="lazy"/>
-            <div class="handpicked-card__shade"></div>
-            <div class="handpicked-card__top"><span>04</span><span>Educational</span></div>
-          </div>
-          <div class="handpicked-card__body">
-            <div><h3>Educational Tours</h3><p>Learning-led journeys designed around students and groups.</p></div>
-            <span class="round-arrow">↗</span>
-          </div>
-        </a>
-        <a class="handpicked-card" href="tours.html">
-          <div class="handpicked-card__media">
-            <img src="https://images.unsplash.com/photo-1734279135096-2854a06faba8?auto=format&fit=crop&fm=jpg&ixlib=rb-4.1.0&q=82&w=2200" alt="Family Tours" loading="lazy"/>
-            <div class="handpicked-card__shade"></div>
-            <div class="handpicked-card__top"><span>05</span><span>Family</span></div>
-          </div>
-          <div class="handpicked-card__body">
-            <div><h3>Family Tours</h3><p>Flexible private holidays for families and mixed-age groups.</p></div>
-            <span class="round-arrow">↗</span>
-          </div>
-        </a>
-        <a class="handpicked-card" href="tours.html">
-          <div class="handpicked-card__media">
-            <img src="https://images.unsplash.com/photo-1711100358840-ce6fd71c31b3?auto=format&fit=crop&fm=jpg&ixlib=rb-4.1.0&q=82&w=2200" alt="Cultural Tours" loading="lazy"/>
-            <div class="handpicked-card__shade"></div>
-            <div class="handpicked-card__top"><span>06</span><span>Culture</span></div>
-          </div>
-          <div class="handpicked-card__body">
-            <div><h3>Cultural Tours</h3><p>Heritage, living traditions and Sri Lanka's historic heart.</p></div>
-            <span class="round-arrow">↗</span>
-          </div>
-        </a>
-        <a class="handpicked-card" href="tours.html">
-          <div class="handpicked-card__media">
-            <img src="https://images.unsplash.com/photo-1776359355863-ced034480487?auto=format&fit=crop&fm=jpg&ixlib=rb-4.1.0&q=82&w=2200" alt="Honeymoon Tours" loading="lazy"/>
-            <div class="handpicked-card__shade"></div>
-            <div class="handpicked-card__top"><span>07</span><span>Honeymoon</span></div>
-          </div>
-          <div class="handpicked-card__body">
-            <div><h3>Honeymoon Tours</h3><p>Romantic private travel with memorable stays and slower pacing.</p></div>
-            <span class="round-arrow">↗</span>
-          </div>
-        </a>
-        <a class="handpicked-card" href="tours.html">
-          <div class="handpicked-card__media">
-            <img src="https://images.unsplash.com/photo-1734279135096-2854a06faba8?auto=format&fit=crop&fm=jpg&ixlib=rb-4.1.0&q=82&w=2200" alt="Jaffna Tours" loading="lazy"/>
-            <div class="handpicked-card__shade"></div>
-            <div class="handpicked-card__top"><span>08</span><span>North</span></div>
-          </div>
-          <div class="handpicked-card__body">
-            <div><h3>Jaffna Tours</h3><p>A deeper route into Sri Lanka's distinctive northern culture.</p></div>
-            <span class="round-arrow">↗</span>
-          </div>
-        </a>
-        <a class="handpicked-card" href="tours.html">
-          <div class="handpicked-card__media">
-            <img src="https://images.unsplash.com/photo-1711100358840-ce6fd71c31b3?auto=format&fit=crop&fm=jpg&ixlib=rb-4.1.0&q=82&w=2200" alt="Ramayana Tours" loading="lazy"/>
-            <div class="handpicked-card__shade"></div>
-            <div class="handpicked-card__top"><span>09</span><span>Ramayana</span></div>
-          </div>
-          <div class="handpicked-card__body">
-            <div><h3>Ramayana Tours</h3><p>Theme-led heritage travel centered on the Ramayana tradition.</p></div>
-            <span class="round-arrow">↗</span>
-          </div>
-        </a>
-        <a class="handpicked-card" href="tours.html">
-          <div class="handpicked-card__media">
-            <img src="https://images.unsplash.com/photo-1782329556749-2fbda4ec1b2c?auto=format&fit=crop&fm=jpg&ixlib=rb-4.1.0&q=82&w=2200" alt="Senior Citizens Tours" loading="lazy"/>
-            <div class="handpicked-card__shade"></div>
-            <div class="handpicked-card__top"><span>10</span><span>Senior</span></div>
-          </div>
-          <div class="handpicked-card__body">
-            <div><h3>Senior Citizens Tours</h3><p>Comfortable pacing, private logistics and thoughtful planning.</p></div>
-            <span class="round-arrow">↗</span>
-          </div>
-        </a>
-        <a class="handpicked-card" href="tours.html">
-          <div class="handpicked-card__media">
-            <img src="https://images.unsplash.com/photo-1734279135096-2854a06faba8?auto=format&fit=crop&fm=jpg&ixlib=rb-4.1.0&q=82&w=2200" alt="Shore Excursions" loading="lazy"/>
-            <div class="handpicked-card__shade"></div>
-            <div class="handpicked-card__top"><span>11</span><span>Shore</span></div>
-          </div>
-          <div class="handpicked-card__body">
-            <div><h3>Shore Excursions</h3><p>Time-conscious private experiences for cruise passengers.</p></div>
-            <span class="round-arrow">↗</span>
-          </div>
-        </a>
-        <a class="handpicked-card" href="tour-short-break.html">
-          <div class="handpicked-card__media">
-            <img src="https://images.unsplash.com/photo-1711100358840-ce6fd71c31b3?auto=format&fit=crop&fm=jpg&ixlib=rb-4.1.0&q=82&w=2200" alt="Short Break Tours" loading="lazy"/>
-            <div class="handpicked-card__shade"></div>
-            <div class="handpicked-card__top"><span>12</span><span>Short break</span></div>
-          </div>
-          <div class="handpicked-card__body">
-            <div><h3>Short Break Tours</h3><p>Compact Sri Lankan getaways with private guiding.</p></div>
-            <span class="round-arrow">↗</span>
-          </div>
-        </a>
-        <a class="handpicked-card" href="tours.html">
-          <div class="handpicked-card__media">
-            <img src="https://images.unsplash.com/photo-1776359355863-ced034480487?auto=format&fit=crop&fm=jpg&ixlib=rb-4.1.0&q=82&w=2200" alt="Sri Lanka & Maldives Tours" loading="lazy"/>
-            <div class="handpicked-card__shade"></div>
-            <div class="handpicked-card__top"><span>13</span><span>Twin destination</span></div>
-          </div>
-          <div class="handpicked-card__body">
-            <div><h3>Sri Lanka & Maldives Tours</h3><p>Culture and nature followed by an island-rest finish.</p></div>
-            <span class="round-arrow">↗</span>
-          </div>
-        </a>
-        <a class="handpicked-card" href="tours.html">
-          <div class="handpicked-card__media">
-            <img src="https://images.unsplash.com/photo-1782329556749-2fbda4ec1b2c?auto=format&fit=crop&fm=jpg&ixlib=rb-4.1.0&q=82&w=2200" alt="Trekking & Hiking Tours" loading="lazy"/>
-            <div class="handpicked-card__shade"></div>
-            <div class="handpicked-card__top"><span>14</span><span>Trekking</span></div>
-          </div>
-          <div class="handpicked-card__body">
-            <div><h3>Trekking & Hiking Tours</h3><p>Walking routes through hills, nature and scenic country.</p></div>
-            <span class="round-arrow">↗</span>
-          </div>
-        </a>
-        <a class="handpicked-card" href="tours.html">
-          <div class="handpicked-card__media">
-            <img src="https://images.unsplash.com/photo-1760533335700-ab38316e265e?auto=format&fit=crop&fm=jpg&ixlib=rb-4.1.0&q=82&w=2200" alt="Wildlife Tours" loading="lazy"/>
-            <div class="handpicked-card__shade"></div>
-            <div class="handpicked-card__top"><span>15</span><span>Wildlife</span></div>
-          </div>
-          <div class="handpicked-card__body">
-            <div><h3>Wildlife Tours</h3><p>Private safari-led journeys through Sri Lanka's wild side.</p></div>
-            <span class="round-arrow">↗</span>
-          </div>
-        </a>
+  <div class="tb-guest-viewport" id="tb-guest-scroll" data-guest-scroll tabindex="0" aria-label="Guest photos — swipe or use arrow keys to browse">
+    <div class="tb-guest-track">
+      <figure class="tb-guest-print"><span class="tb-guest-clip" aria-hidden="true"></span><div class="tb-guest-photo"><img src="assets/guest-memories/guest-01.webp" alt="Guests enjoying a Sri Lankan train experience" loading="lazy" decoding="async" draggable="false"/></div></figure>
+      <figure class="tb-guest-print"><span class="tb-guest-clip" aria-hidden="true"></span><div class="tb-guest-photo"><img src="assets/guest-memories/guest-02.webp" alt="Family beside a traditional postbox in Ella" loading="lazy" decoding="async" draggable="false"/></div></figure>
+      <figure class="tb-guest-print"><span class="tb-guest-clip" aria-hidden="true"></span><div class="tb-guest-photo"><img src="assets/guest-memories/guest-03.webp" alt="Couple sharing a moment beside a Sri Lankan train" loading="lazy" decoding="async" draggable="false"/></div></figure>
+      <figure class="tb-guest-print is-rotated"><span class="tb-guest-clip" aria-hidden="true"></span><div class="tb-guest-photo"><img src="assets/guest-memories/guest-04.webp" alt="Guests together at the airport" loading="lazy" decoding="async" draggable="false"/></div></figure>
+      <figure class="tb-guest-print"><span class="tb-guest-clip" aria-hidden="true"></span><div class="tb-guest-photo"><img src="assets/guest-memories/guest-05.webp" alt="Family at the airport" loading="lazy" decoding="async" draggable="false"/></div></figure>
+      <figure class="tb-guest-print"><span class="tb-guest-clip" aria-hidden="true"></span><div class="tb-guest-photo"><img src="assets/guest-memories/guest-06.webp" alt="Guest exploring a Sri Lankan tea plantation" loading="lazy" decoding="async" draggable="false"/></div></figure>
+      <figure class="tb-guest-print"><span class="tb-guest-clip" aria-hidden="true"></span><div class="tb-guest-photo"><img src="assets/guest-memories/guest-07.webp" alt="Guest on a river adventure" loading="lazy" decoding="async" draggable="false"/></div></figure>
+      <figure class="tb-guest-print"><span class="tb-guest-clip" aria-hidden="true"></span><div class="tb-guest-photo"><img src="assets/guest-memories/guest-08.webp" alt="Family enjoying a waterfall visit" loading="lazy" decoding="async" draggable="false"/></div></figure>
+      <figure class="tb-guest-print"><span class="tb-guest-clip" aria-hidden="true"></span><div class="tb-guest-photo"><img src="assets/guest-memories/guest-09.webp" alt="Couple sharing a moment at a waterfall" loading="lazy" decoding="async" draggable="false"/></div></figure>
+      <figure class="tb-guest-print"><span class="tb-guest-clip" aria-hidden="true"></span><div class="tb-guest-photo"><img src="assets/guest-memories/guest-10.jpeg" alt="Travelers on a safari jeep" loading="lazy" decoding="async" draggable="false"/></div></figure>
+      <figure class="tb-guest-print"><span class="tb-guest-clip" aria-hidden="true"></span><div class="tb-guest-photo"><img src="assets/guest-memories/guest-11.jpeg" alt="Travelers with an elephant" loading="lazy" decoding="async" draggable="false"/></div></figure>
+      <figure class="tb-guest-print"><span class="tb-guest-clip" aria-hidden="true"></span><div class="tb-guest-photo"><img src="assets/guest-memories/guest-12.webp" alt="Family at a river" loading="lazy" decoding="async" draggable="false"/></div></figure>
+      <figure class="tb-guest-print"><span class="tb-guest-clip" aria-hidden="true"></span><div class="tb-guest-photo"><img src="assets/guest-memories/guest-13.webp" alt="Travelers in a Sri Lankan tuk-tuk" loading="lazy" decoding="async" draggable="false"/></div></figure>
+      <figure class="tb-guest-print"><span class="tb-guest-clip" aria-hidden="true"></span><div class="tb-guest-photo"><img src="assets/guest-memories/guest-14.webp" alt="Guest experiencing tea country" loading="lazy" decoding="async" draggable="false"/></div></figure>
     </div>
-  </div>
-  <div class="container handpicked-progress" aria-hidden="true">
-    <span><i data-handpicked-progress></i></span>
-    <small>Scroll to explore →</small>
   </div>
 </section>
-<section class="section destinations-preview">
+
+<section class="section destinations-preview tb-destination-section" data-destination-explorer>
   <div class="container">
     <div class="section-head split-head">
-      <div><div class="eyebrow reveal">Destinations</div><h2 class="section-title reveal">Four moods.<br><em>One island.</em></h2></div>
-      <p class="section-lede reveal">Explore Sri Lanka through the destination groups used across the Tabroban site: cultural heritage, exotic beaches, scenic hill country and wildlife sanctuaries.</p>
+      <div><div class="eyebrow reveal">Destinations</div><h2 class="section-title reveal">Five moods.<br><em>One island.</em></h2></div>
+      <p class="section-lede reveal">Explore Sri Lanka in your own way: ancient heritage, tropical beaches, scenic hills, wildlife and peaceful moments of mindfulness.</p>
     </div>
-    <div class="destination-strips">
-      <a class="destination-strip reveal" href="destinations.html"><span>01</span><b>Cultural Heritage</b><em>Sigiriya · Kandy · ancient cities</em><i>↗</i></a>
-      <a class="destination-strip reveal" href="destinations.html"><span>02</span><b>Exotic Beaches</b><em>South coast · island horizons</em><i>↗</i></a>
-      <a class="destination-strip reveal" href="destinations.html"><span>03</span><b>Hill Country</b><em>Tea country · scenic rail</em><i>↗</i></a>
-      <a class="destination-strip reveal" href="destinations.html"><span>04</span><b>Wildlife Sanctuaries</b><em>Safari · forest · wetlands</em><i>↗</i></a>
+    <div class="tb-destination-layout">
+      <div class="tb-destination-options" role="group" aria-label="Choose a destination experience">
+          <button class="tb-destination-choice is-active" type="button" data-destination-choice="0" aria-pressed="true" aria-controls="tb-destination-preview">
+            <span><b>Cultural Heritage</b><span>Sigiriya · Kandy · ancient cities</span></span><span class="tb-choice-chevron" aria-hidden="true">›</span>
+          </button>
+          <button class="tb-destination-choice" type="button" data-destination-choice="1" aria-pressed="false" aria-controls="tb-destination-preview">
+            <span><b>Exotic Beaches</b><span>South coast · island horizons</span></span><span class="tb-choice-chevron" aria-hidden="true">›</span>
+          </button>
+          <button class="tb-destination-choice" type="button" data-destination-choice="2" aria-pressed="false" aria-controls="tb-destination-preview">
+            <span><b>Hill Country</b><span>Tea country · scenic rail</span></span><span class="tb-choice-chevron" aria-hidden="true">›</span>
+          </button>
+          <button class="tb-destination-choice" type="button" data-destination-choice="3" aria-pressed="false" aria-controls="tb-destination-preview">
+            <span><b>Wildlife Sanctuaries</b><span>Safari · forest · wetlands</span></span><span class="tb-choice-chevron" aria-hidden="true">›</span>
+          </button>
+          <button class="tb-destination-choice" type="button" data-destination-choice="4" aria-pressed="false" aria-controls="tb-destination-preview">
+            <span><b>Meditations</b><span>Mindfulness · stillness · nature</span></span><span class="tb-choice-chevron" aria-hidden="true">›</span>
+          </button>
+      </div>
+      <div class="tb-destination-preview" id="tb-destination-preview" aria-live="polite">
+        <div class="tb-destination-imagery">
+          <figure class="tb-destination-frame is-active" data-destination-frame="0" aria-hidden="false">
+            <img src="https://images.unsplash.com/photo-1665849050430-5e8c16bacf7e?auto=format&amp;fit=crop&amp;fm=jpg&amp;ixlib=rb-4.1.0&amp;q=82&amp;w=1400" alt="Temple of the Tooth in Kandy" loading="lazy" decoding="async"/>
+          </figure>
+          <figure class="tb-destination-frame" data-destination-frame="1" aria-hidden="true">
+            <img src="https://images.unsplash.com/photo-1776359355863-ced034480487?auto=format&amp;fit=crop&amp;fm=jpg&amp;ixlib=rb-4.1.0&amp;q=82&amp;w=1400" alt="Sri Lankan tropical coastline" loading="lazy" decoding="async"/>
+          </figure>
+          <figure class="tb-destination-frame" data-destination-frame="2" aria-hidden="true">
+            <img src="assets/ella-tea-plantations-hero.jpg" alt="Misty green tea plantations in Ella, Sri Lanka" loading="lazy" decoding="async"/>
+          </figure>
+          <figure class="tb-destination-frame" data-destination-frame="3" aria-hidden="true">
+            <img src="https://images.unsplash.com/photo-1760533335700-ab38316e265e?auto=format&amp;fit=crop&amp;fm=jpg&amp;ixlib=rb-4.1.0&amp;q=82&amp;w=1400" alt="Wildlife in Sri Lanka" loading="lazy" decoding="async"/>
+          </figure>
+          <figure class="tb-destination-frame" data-destination-frame="4" aria-hidden="true">
+            <img src="https://images.pexels.com/photos/32794974/pexels-photo-32794974/free-photo-of-woman-meditating-outdoors-in-lush-forest.jpeg?auto=compress&amp;dpr=1&amp;h=750&amp;w=1260" alt="A person meditating in a lush forest" loading="lazy" decoding="async" data-meditation-photo/>
+          </figure>
+        </div>
+        <div class="tb-destination-caption">
+          <span data-destination-subtitle>Sigiriya · Kandy · ancient cities</span>
+          <h3 data-destination-title>Cultural Heritage</h3>
+          <a data-destination-link href="destinations.html">Explore cultural destinations</a>
+        </div>
+      </div>
     </div>
   </div>
 </section>
 
-<section class="cinematic-panel" style="--panel-image:url('https://images.unsplash.com/photo-1734279135096-2854a06faba8?auto=format&fit=crop&fm=jpg&ixlib=rb-4.1.0&q=82&w=2200')">
+<section class="cinematic-panel tb-twin-islands">
+  <img class="tb-twin-islands-photo" src="assets/twin-islands-journey.webp" alt="Couple overlooking Sri Lanka’s lush hill country" width="1920" height="1080" loading="lazy" decoding="async"/>
   <div class="cinematic-panel__shade"></div>
   <div class="container cinematic-panel__content">
-    <div class="eyebrow reveal">Sri Lanka + Maldives</div>
-    <h2 class="display display--small reveal">Two islands.<br><em>One seamless journey.</em></h2>
-    <p class="reveal">Pair Sri Lanka’s culture and nature with a slow, restorative Maldives finish — privately customized through one planning journey.</p>
-    <a class="button button--gold reveal" href="tours.html">Explore twin-destination travel ↗</a>
+    <div class="eyebrow reveal">Honeymoon Tours</div>
+    <h2 class="display display--small reveal">Your love story.<br><em>Our island.</em></h2>
+    <p class="reveal">Begin your next chapter together in Sri Lanka. From misty tea hills and scenic railway journeys to peaceful coastal escapes, we tailor your private honeymoon around the moments you want to share.</p>
+    <a class="button button--gold reveal" href="plan-my-trip.html">Plan your honeymoon ↗</a>
   </div>
 </section>
 
-<section class="section section--cream fleet-showcase-section" data-fleet-showcase>
-  <div class="container service-split fleet-showcase">
-    <div class="service-split__copy fleet-showcase__copy">
+<section class="section tb-ride-section" data-ride-explorer>
+  <div class="container tb-ride-layout">
+    <div class="tb-ride-copy">
       <div class="eyebrow reveal">Your private ride</div>
       <h2 class="section-title reveal">Comfort moves<br><em>with you.</em></h2>
       <p class="reveal">Transport is a core part of the Tabroban experience, with private cars, vans and larger vehicles matched to party size, supported by chauffeurs and guides.</p>
-      <div class="service-list reveal">
-        <span>Private cars · 1–3 travelers</span>
-        <span>Compact cars · city & short transfers</span>
-        <span>Vans · families & small groups</span>
-        <span>Mini buses · medium groups</span>
-        <span>Luxury coaches · larger groups & MICE</span>
-      </div>
-      <div class="fleet-scroll-hint reveal">Scroll to move through the fleet ↓</div>
     </div>
-
-    <div class="vehicle-stage" data-vehicle-stage>
-      <div class="vehicle-stage__line" aria-hidden="true"></div>
-
-      <figure class="vehicle-item">
-        <img src="assets/vehicles/prius.png" alt="Prius style private car"/>
-        <figcaption><span>01</span><div><b>Prius</b><small>Private car · 1–3 travelers</small></div></figcaption>
-      </figure>
-
-      <figure class="vehicle-item">
-        <img src="assets/vehicles/wagon-r.png" alt="Wagon R style compact car"/>
-        <figcaption><span>02</span><div><b>Wagon R</b><small>Compact ride · city & short transfers</small></div></figcaption>
-      </figure>
-
-      <figure class="vehicle-item">
-        <img src="assets/vehicles/hiace-van.png" alt="Toyota Hiace passenger van"/>
-        <figcaption><span>03</span><div><b>Hiace Van</b><small>Private van · families & small groups</small></div></figcaption>
-      </figure>
-
-      <figure class="vehicle-item">
-        <img src="assets/vehicles/coaster.png" alt="Coaster style mini bus"/>
-        <figcaption><span>04</span><div><b>Coaster Bus</b><small>Mini bus · medium-size groups</small></div></figcaption>
-      </figure>
-
-      <figure class="vehicle-item">
-        <img src="assets/vehicles/luxury-bus.png" alt="Luxury coach bus"/>
-        <figcaption><span>05</span><div><b>Luxury Bus</b><small>Premium coach · larger groups & MICE</small></div></figcaption>
-      </figure>
-
-      <div class="vehicle-stage__counter"><span>01</span><i></i><span>05</span></div>
+    <div class="tb-ride-options" role="group" aria-label="Choose your vehicle">
+        <button type="button" class="tb-ride-choice is-active" data-ride-choice="0" aria-pressed="true" aria-controls="tb-ride-preview">
+          <img src="assets/vehicles/prius.png" alt="" width="82" height="58" loading="lazy"/>
+          <span><b>Private cars</b><small>1–3 travelers</small></span><span class="tb-choice-chevron" aria-hidden="true">›</span>
+        </button>
+        <button type="button" class="tb-ride-choice" data-ride-choice="1" aria-pressed="false" aria-controls="tb-ride-preview">
+          <img src="assets/vehicles/wagon-r.png" alt="" width="82" height="58" loading="lazy"/>
+          <span><b>Compact cars</b><small>City &amp; short transfers</small></span><span class="tb-choice-chevron" aria-hidden="true">›</span>
+        </button>
+        <button type="button" class="tb-ride-choice" data-ride-choice="2" aria-pressed="false" aria-controls="tb-ride-preview">
+          <img src="assets/vehicles/hiace-van.png" alt="" width="82" height="58" loading="lazy"/>
+          <span><b>Vans</b><small>Families &amp; small groups</small></span><span class="tb-choice-chevron" aria-hidden="true">›</span>
+        </button>
+        <button type="button" class="tb-ride-choice" data-ride-choice="3" aria-pressed="false" aria-controls="tb-ride-preview">
+          <img src="assets/vehicles/coaster.png" alt="" width="82" height="58" loading="lazy"/>
+          <span><b>Mini buses</b><small>Medium groups</small></span><span class="tb-choice-chevron" aria-hidden="true">›</span>
+        </button>
+        <button type="button" class="tb-ride-choice" data-ride-choice="4" aria-pressed="false" aria-controls="tb-ride-preview">
+          <img src="assets/vehicles/luxury-bus.png" alt="" width="82" height="58" loading="lazy"/>
+          <span><b>Luxury coaches</b><small>Larger groups &amp; MICE</small></span><span class="tb-choice-chevron" aria-hidden="true">›</span>
+        </button>
+    </div>
+    <div class="tb-ride-preview" id="tb-ride-preview" aria-live="polite">
+      <div class="tb-ride-visual">
+        <figure class="tb-ride-frame is-active" data-ride-frame="0" aria-hidden="false">
+          <img src="assets/vehicles/prius.png" alt="Prius style private car" width="1254" height="1254" loading="lazy" decoding="async"/>
+        </figure>
+        <figure class="tb-ride-frame" data-ride-frame="1" aria-hidden="true">
+          <img src="assets/vehicles/wagon-r.png" alt="Wagon R style compact car" width="1254" height="1254" loading="lazy" decoding="async"/>
+        </figure>
+        <figure class="tb-ride-frame" data-ride-frame="2" aria-hidden="true">
+          <img src="assets/vehicles/hiace-van.png" alt="Toyota Hiace passenger van" width="1254" height="1254" loading="lazy" decoding="async"/>
+        </figure>
+        <figure class="tb-ride-frame" data-ride-frame="3" aria-hidden="true">
+          <img src="assets/vehicles/coaster.png" alt="Coaster style mini bus" width="1254" height="1254" loading="lazy" decoding="async"/>
+        </figure>
+        <figure class="tb-ride-frame" data-ride-frame="4" aria-hidden="true">
+          <img src="assets/vehicles/luxury-bus.png" alt="Luxury coach bus" width="1254" height="1254" loading="lazy" decoding="async"/>
+        </figure>
+      </div>
+      <div class="tb-ride-detail">
+        <div>
+          <span data-ride-label>Private car · 1–3 travelers</span>
+          <h3 data-ride-title>Prius</h3>
+          <p data-ride-description>A comfortable private ride for solo travelers, couples and small parties.</p>
+        </div>
+        <a class="tb-ride-action" href="plan-my-trip.html">Plan my trip</a>
+      </div>
     </div>
   </div>
 </section>
@@ -456,6 +597,7 @@
         <div>
           <div class="footer__title">Discover</div>
           <a href="tours.html">Round Tours</a>
+          <a href="tours.html#photo-credits">Photo credits</a>
           <a href="day-tours.html">Day Tours</a>
           <a href="destinations.html">Destinations</a>
           <a href="experiences.html">Things to do</a>
@@ -488,5 +630,9 @@
   <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
   <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
   <script src="assets/app.js"></script>
+  <script src="assets/home-hero.js?v=7"></script>
+  <script src="assets/seasonal-explorer.js?v=1"></script>
+  <script src="assets/home-explore.js?v=1"></script>
+  <script src="assets/guest-gallery.js?v=1"></script>
 </body>
 </html>

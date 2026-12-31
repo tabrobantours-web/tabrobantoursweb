@@ -10,6 +10,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;600&family=Italiana&display=swap" rel="stylesheet"/>
   <link rel="stylesheet" href="assets/styles.css"/>
+  <link rel="stylesheet" href="assets/itinerary.css?v=1"/>
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml"/>
 </head>
 <body>
@@ -76,7 +77,9 @@
     <div class="planner-card reveal" data-step-form>
       <div class="planner-progress"><span data-progress-bar></span></div>
       <div class="planner-steps"><span class="is-active">01</span><span>02</span><span>03</span><span>04</span></div>
+      <div class="iti-selected-plan" data-selected-itinerary hidden></div>
       <form id="trip-planner" action="https://formsubmit.co/tabrobantours@gmail.com" method="POST">
+        <input type="hidden" name="selected_itinerary" value="" disabled/>
         <input type="hidden" name="_subject" value="New Tabroban Tours - Trip Planning Request"/>
         <input type="hidden" name="_template" value="table"/>
         <input type="hidden" name="_captcha" value="false"/>
@@ -179,5 +182,6 @@
   <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
   <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
   <script src="assets/app.js"></script>
+  <script src="assets/itinerary-plan.js?v=1"></script>
 </body>
 </html>

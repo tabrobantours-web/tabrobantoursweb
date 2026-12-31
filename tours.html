@@ -4,12 +4,13 @@
   <meta charset="utf-8"/>
   <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"/>
   <title>Round Tours — Tabroban Tours</title>
-  <meta name="description" content="Private multi-day Sri Lanka tour categories and tailor-made itineraries."/>
+  <meta name="description" content="Explore 13 private multi-day Sri Lanka itineraries, with routes, daily schedules and tailor-made enquiry options."/>
   <meta name="theme-color" content="#17342c"/>
   <link rel="preconnect" href="https://fonts.googleapis.com"/>
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;600&family=Italiana&display=swap" rel="stylesheet"/>
   <link rel="stylesheet" href="assets/styles.css"/>
+  <link rel="stylesheet" href="assets/itinerary.css?v=2"/>
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml"/>
 </head>
 <body>
@@ -56,7 +57,7 @@
     
   <main>
     <section class="inner-hero">
-      <div class="inner-hero__media" data-parallax data-speed="0.13" style="background-image:url('https://images.unsplash.com/photo-1782329556749-2fbda4ec1b2c?auto=format&fit=crop&fm=jpg&ixlib=rb-4.1.0&q=82&w=2200')"></div>
+      <div class="inner-hero__media" data-parallax data-speed="0.13" style="background-image:url('assets/ella-tea-plantations-hero.jpg')"></div>
       <div class="inner-hero__shade"></div>
       <div class="container inner-hero__content">
         <div class="eyebrow reveal">Round Tours</div>
@@ -66,70 +67,54 @@
       </div>
     </section>
     
-<section class="section section--cream">
+<section class="section section--cream iti-catalog" id="itineraries">
   <div class="container">
-    <div class="catalog-toolbar reveal">
-      <div><span class="eyebrow">Explore by Style</span><h2>Curated journeys for every kind of traveller</h2></div>
-      <div class="filter-row" data-filter-group>
-        <button class="filter-btn is-active" data-filter="all">All</button>
-        <button class="filter-btn" data-filter="family">Family</button>
-        <button class="filter-btn" data-filter="honeymoon">Honeymoon</button>
-        <button class="filter-btn" data-filter="culture">Culture</button>
-        <button class="filter-btn" data-filter="wildlife">Wildlife</button>
-        <button class="filter-btn" data-filter="beach">Beach</button>
-      </div>
+    <div class="catalog-toolbar">
+      <div><span class="eyebrow">Private itineraries</span><h2>Find your journey.</h2><p>13 suggested tours, from three-day escapes to a fourteen-day island discovery.</p></div>
+      <div class="filter-row" data-filter-group><button type="button" class="filter-btn is-active" data-filter="all">All</button><button type="button" class="filter-btn" data-filter="round">Island circuits</button><button type="button" class="filter-btn" data-filter="culture">Culture</button><button type="button" class="filter-btn" data-filter="beach">Beach</button><button type="button" class="filter-btn" data-filter="nature">Nature &amp; wildlife</button><button type="button" class="filter-btn" data-filter="family">Family</button><button type="button" class="filter-btn" data-filter="honeymoon">Honeymoon</button><button type="button" class="filter-btn" data-filter="wellness">Wellness</button><button type="button" class="filter-btn" data-filter="pilgrimage">Pilgrimage</button></div>
     </div>
-    <div class="catalog-grid" data-filter-grid><a class="catalog-card reveal" data-category="short-break" href="tour-short-break.html">
-      <div class="catalog-card__image"><img src="https://images.unsplash.com/photo-1711100358840-ce6fd71c31b3?auto=format&fit=crop&fm=jpg&ixlib=rb-4.1.0&q=82&w=2400" alt="Short Break Tours" loading="lazy"/><span>Short break</span></div>
-      <div class="catalog-card__body"><h3>Short Break Tours</h3><p>Compact private escapes for travelers with limited time.</p><span class="text-cta">Explore journey ↗</span></div>
-    </a>
-<a class="catalog-card reveal" data-category="family" href="plan-my-trip.html">
-      <div class="catalog-card__image"><img src="https://images.unsplash.com/photo-1734279135096-2854a06faba8?auto=format&fit=crop&fm=jpg&ixlib=rb-4.1.0&q=82&w=2200" alt="Family Tours" loading="lazy"/><span>Family</span></div>
-      <div class="catalog-card__body"><h3>Family Tours</h3><p>Flexible journeys shaped for families and mixed-age groups.</p><span class="text-cta">Explore journey ↗</span></div>
-    </a>
-<a class="catalog-card reveal" data-category="honeymoon" href="plan-my-trip.html">
-      <div class="catalog-card__image"><img src="https://images.unsplash.com/photo-1776359355863-ced034480487?auto=format&fit=crop&fm=jpg&ixlib=rb-4.1.0&q=82&w=2200" alt="Honeymoon Tours" loading="lazy"/><span>Honeymoon</span></div>
-      <div class="catalog-card__body"><h3>Honeymoon Tours</h3><p>Romantic private travel with slower pacing and memorable stays.</p><span class="text-cta">Explore journey ↗</span></div>
-    </a>
-<a class="catalog-card reveal" data-category="culture" href="plan-my-trip.html">
-      <div class="catalog-card__image"><img src="https://images.unsplash.com/photo-1665849050430-5e8c16bacf7e?auto=format&fit=crop&fm=jpg&ixlib=rb-4.1.0&q=82&w=2200" alt="Cultural Tours" loading="lazy"/><span>Culture</span></div>
-      <div class="catalog-card__body"><h3>Cultural Tours</h3><p>Heritage-led journeys through Sri Lanka’s historic and spiritual side.</p><span class="text-cta">Explore journey ↗</span></div>
-    </a>
-<a class="catalog-card reveal" data-category="wildlife" href="plan-my-trip.html">
-      <div class="catalog-card__image"><img src="https://images.unsplash.com/photo-1760533335700-ab38316e265e?auto=format&fit=crop&fm=jpg&ixlib=rb-4.1.0&q=82&w=2200" alt="Wildlife Tours" loading="lazy"/><span>Wildlife</span></div>
-      <div class="catalog-card__body"><h3>Wildlife Tours</h3><p>Safari and nature-focused private itineraries.</p><span class="text-cta">Explore journey ↗</span></div>
-    </a>
-<a class="catalog-card reveal" data-category="adventure" href="plan-my-trip.html">
-      <div class="catalog-card__image"><img src="https://images.unsplash.com/photo-1782329556749-2fbda4ec1b2c?auto=format&fit=crop&fm=jpg&ixlib=rb-4.1.0&q=82&w=2200" alt="Adventure Tours" loading="lazy"/><span>Adventure</span></div>
-      <div class="catalog-card__body"><h3>Adventure Tours</h3><p>Outdoor experiences, active days and changing landscapes.</p><span class="text-cta">Explore journey ↗</span></div>
-    </a>
-<a class="catalog-card reveal" data-category="beach" href="plan-my-trip.html">
-      <div class="catalog-card__image"><img src="https://images.unsplash.com/photo-1776359355863-ced034480487?auto=format&fit=crop&fm=jpg&ixlib=rb-4.1.0&q=82&w=2200" alt="Beach Tours" loading="lazy"/><span>Beach</span></div>
-      <div class="catalog-card__body"><h3>Beach Tours</h3><p>Tropical coastlines paired with private transfers and relaxed days.</p><span class="text-cta">Explore journey ↗</span></div>
-    </a>
-<a class="catalog-card reveal" data-category="pilgrimage" href="plan-my-trip.html">
-      <div class="catalog-card__image"><img src="https://images.unsplash.com/photo-1665849050430-5e8c16bacf7e?auto=format&fit=crop&fm=jpg&ixlib=rb-4.1.0&q=82&w=2200" alt="Buddhist Pilgrimage Tours" loading="lazy"/><span>Pilgrimage</span></div>
-      <div class="catalog-card__body"><h3>Buddhist Pilgrimage Tours</h3><p>Pilgrimage-focused travel through Buddhist heritage sites.</p><span class="text-cta">Explore journey ↗</span></div>
-    </a>
-<a class="catalog-card reveal" data-category="heritage" href="plan-my-trip.html">
-      <div class="catalog-card__image"><img src="https://images.unsplash.com/photo-1711100358840-ce6fd71c31b3?auto=format&fit=crop&fm=jpg&ixlib=rb-4.1.0&q=82&w=2400" alt="Ramayana Tours" loading="lazy"/><span>Heritage</span></div>
-      <div class="catalog-card__body"><h3>Ramayana Tours</h3><p>Theme-led heritage journeys centered on the Ramayana tradition.</p><span class="text-cta">Explore journey ↗</span></div>
-    </a>
-<a class="catalog-card reveal" data-category="senior" href="plan-my-trip.html">
-      <div class="catalog-card__image"><img src="https://images.unsplash.com/photo-1734279135096-2854a06faba8?auto=format&fit=crop&fm=jpg&ixlib=rb-4.1.0&q=82&w=2200" alt="Senior Citizens Tours" loading="lazy"/><span>Senior</span></div>
-      <div class="catalog-card__body"><h3>Senior Citizens Tours</h3><p>Comfortable pacing and private logistics for senior travelers.</p><span class="text-cta">Explore journey ↗</span></div>
-    </a>
-<a class="catalog-card reveal" data-category="shore" href="plan-my-trip.html">
-      <div class="catalog-card__image"><img src="https://images.unsplash.com/photo-1734279135096-2854a06faba8?auto=format&fit=crop&fm=jpg&ixlib=rb-4.1.0&q=82&w=2200" alt="Shore Excursions" loading="lazy"/><span>Shore</span></div>
-      <div class="catalog-card__body"><h3>Shore Excursions</h3><p>Time-conscious private experiences designed for cruise passengers.</p><span class="text-cta">Explore journey ↗</span></div>
-    </a>
-<a class="catalog-card reveal" data-category="twin-destination" href="plan-my-trip.html">
-      <div class="catalog-card__image"><img src="https://images.unsplash.com/photo-1776359355863-ced034480487?auto=format&fit=crop&fm=jpg&ixlib=rb-4.1.0&q=82&w=2200" alt="Sri Lanka & Maldives" loading="lazy"/><span>Twin destination</span></div>
-      <div class="catalog-card__body"><h3>Sri Lanka & Maldives</h3><p>Twin-destination journeys combining culture, nature and island rest.</p><span class="text-cta">Explore journey ↗</span></div>
+    <div class="catalog-grid" data-filter-grid><a class="catalog-card iti-catalog-card" data-category="beach" href="tour-southern-beach-escape.html">
+      <div class="catalog-card__image"><img src="assets/itinerary-covers/southern-beach-escape.webp" alt="Turquoise coastal bay with colourful fishing boats" class="iti-cover-photo" style="--cover-position:50% 60%" width="1535" height="2048" loading="lazy" decoding="async"/><span>3 days · 2 nights</span></div>
+      <div class="catalog-card__body"><div class="iti-card-label">Beach escape</div><h3>Southern Beach Escape</h3><p>Golden shores, Galle Fort and a relaxed coastal escape from Bentota to Unawatuna.</p><span class="text-cta">View itinerary <span aria-hidden="true">↗</span></span></div>
+    </a><a class="catalog-card iti-catalog-card" data-category="culture" href="tour-colombo-kandy-city-tour.html">
+      <div class="catalog-card__image"><img src="assets/itinerary-covers/colombo-kandy-city-tour.webp" alt="Queen&#x27;s Hotel with an elephant and street activity in Kandy" class="iti-cover-photo" style="--cover-position:50% 59%" width="941" height="1672" loading="lazy" decoding="async"/><span>4 days · 3 nights</span></div>
+      <div class="catalog-card__body"><div class="iti-card-label">City &amp; culture</div><h3>Colombo &amp; Kandy City Tour</h3><p>Explore Kandy’s sacred landmarks and gardens before discovering Colombo’s city life and shopping.</p><span class="text-cta">View itinerary <span aria-hidden="true">↗</span></span></div>
+    </a><a class="catalog-card iti-catalog-card" data-category="culture" href="tour-cultural-triangle-tour.html">
+      <div class="catalog-card__image"><img src="assets/itinerary-covers/cultural-triangle-tour.webp" alt="Sigiriya Rock Fortress rising above a misty forest" class="iti-cover-photo" style="--cover-position:50% 58%" width="1365" height="2048" loading="lazy" decoding="async"/><span>5 days · 4 nights</span></div>
+      <div class="catalog-card__body"><div class="iti-card-label">Heritage</div><h3>Cultural Triangle Tour</h3><p>Discover Sigiriya, Dambulla and the ancient city of Polonnaruwa, with time for village landscapes.</p><span class="text-cta">View itinerary <span aria-hidden="true">↗</span></span></div>
+    </a><a class="catalog-card iti-catalog-card" data-category="round" href="tour-sri-lanka-classic-tour.html">
+      <div class="catalog-card__image"><img src="assets/itinerary-covers/sri-lanka-classic-tour.webp" alt="Blue train winding through tropical greenery with a traveller at the doorway" class="iti-cover-photo" style="--cover-position:50% 56%" width="941" height="1672" loading="lazy" decoding="async"/><span>7 days · 6 nights</span></div>
+      <div class="catalog-card__body"><div class="iti-card-label">Island circuit</div><h3>Sri Lanka Classic Tour</h3><p>A compact island journey through ancient heritage, scenic railway, safari and the southern coastline.</p><span class="text-cta">View itinerary <span aria-hidden="true">↗</span></span></div>
+    </a><a class="catalog-card iti-catalog-card" data-category="nature" href="tour-hill-country-scenic-train-journey.html">
+      <div class="catalog-card__image"><img src="assets/itinerary-covers/hill-country-scenic-train-journey.webp" alt="Winding road through green tea plantations and mountain slopes" class="iti-cover-photo" style="--cover-position:50% 56%" width="1536" height="2048" loading="lazy" decoding="async"/><span>6 days · 5 nights</span></div>
+      <div class="catalog-card__body"><div class="iti-card-label">Hill country</div><h3>Hill Country &amp; Scenic Train Journey</h3><p>Tea estates, cool mountain towns, waterfalls and a scenic train journey to Ella.</p><span class="text-cta">View itinerary <span aria-hidden="true">↗</span></span></div>
+    </a><a class="catalog-card iti-catalog-card" data-category="nature" href="tour-wildlife-safari-adventure.html">
+      <div class="catalog-card__image"><img src="assets/itinerary-covers/wildlife-safari-adventure.webp" alt="Leopard resting on a rock among green foliage" class="iti-cover-photo" style="--cover-position:50% 48%" width="1365" height="2048" loading="lazy" decoding="async"/><span>7 days · 6 nights</span></div>
+      <div class="catalog-card__body"><div class="iti-card-label">Wildlife &amp; safari</div><h3>Wildlife &amp; Safari Adventure</h3><p>Explore rainforest biodiversity and Sri Lanka’s wild elephant habitats with guided safaris.</p><span class="text-cta">View itinerary <span aria-hidden="true">↗</span></span></div>
+    </a><a class="catalog-card iti-catalog-card" data-category="family" href="tour-sri-lanka-family-holiday.html">
+      <div class="catalog-card__image"><img src="assets/itinerary-covers/sri-lanka-family-holiday.webp" alt="Two children and an adult with a blue travel vehicle" class="iti-cover-photo" style="--cover-position:50% 34%" width="1365" height="2048" loading="lazy" decoding="async"/><span>8 days · 7 nights</span></div>
+      <div class="catalog-card__body"><div class="iti-card-label">Family holiday</div><h3>Sri Lanka Family Holiday</h3><p>Share family-friendly heritage, gardens, wildlife experiences and an easy beach resort stay.</p><span class="text-cta">View itinerary <span aria-hidden="true">↗</span></span></div>
+    </a><a class="catalog-card iti-catalog-card" data-category="honeymoon" href="tour-romantic-honeymoon-escape.html">
+      <div class="catalog-card__image"><img src="assets/itinerary-covers/romantic-honeymoon-escape.webp" alt="A couple embracing by a tropical beach" class="iti-cover-photo" style="--cover-position:50% 34%" width="1364" height="2048" loading="lazy" decoding="async"/><span>7 days · 6 nights</span></div>
+      <div class="catalog-card__body"><div class="iti-card-label">Honeymoon</div><h3>Romantic Honeymoon Escape</h3><p>A private journey for two, from misty tea hills and scenic rail to quiet southern beaches.</p><span class="text-cta">View itinerary <span aria-hidden="true">↗</span></span></div>
+    </a><a class="catalog-card iti-catalog-card" data-category="round" href="tour-sri-lanka-highlights.html">
+      <div class="catalog-card__image"><img src="assets/itinerary-covers/sri-lanka-highlights.webp" alt="Galle Fort lighthouse with palms and coastal greenery" class="iti-cover-photo" style="--cover-position:37% 53%" width="1365" height="2048" loading="lazy" decoding="async"/><span>10 days · 9 nights</span></div>
+      <div class="catalog-card__body"><div class="iti-card-label">Island circuit</div><h3>Sri Lanka Highlights</h3><p>A balanced ten-day adventure through ancient sites, tea country, wildlife and coastal relaxation.</p><span class="text-cta">View itinerary <span aria-hidden="true">↗</span></span></div>
+    </a><a class="catalog-card iti-catalog-card" data-category="wellness" href="tour-sri-lanka-wellness-ayurveda-retreat.html">
+      <div class="catalog-card__image"><img src="assets/itinerary-covers/sri-lanka-wellness-ayurveda-retreat.webp" alt="A woman meditating on a rock beside a mountain stream" class="iti-cover-photo" style="--cover-position:68% 48%" width="1365" height="2048" loading="lazy" decoding="async"/><span>10 days · 9 nights</span></div>
+      <div class="catalog-card__body"><div class="iti-card-label">Wellness</div><h3>Sri Lanka Wellness &amp; Ayurveda Retreat</h3><p>Unhurried time at a south-west coast wellness retreat, with mindful routines and optional local discovery.</p><span class="text-cta">View itinerary <span aria-hidden="true">↗</span></span></div>
+    </a><a class="catalog-card iti-catalog-card" data-category="round" href="tour-ultimate-sri-lanka-discovery.html">
+      <div class="catalog-card__image"><img src="assets/itinerary-covers/ultimate-sri-lanka-discovery.webp" alt="Ancient brick stupa and tropical trees reflected in water" class="iti-cover-photo" style="--cover-position:56% 46%" width="1367" height="2048" loading="lazy" decoding="async"/><span>14 days · 13 nights</span></div>
+      <div class="catalog-card__body"><div class="iti-card-label">Grand island circuit</div><h3>Ultimate Sri Lanka Discovery</h3><p>Fourteen days connecting sacred cities, hill country, wildlife sanctuaries and the coast.</p><span class="text-cta">View itinerary <span aria-hidden="true">↗</span></span></div>
+    </a><a class="catalog-card iti-catalog-card" data-category="pilgrimage" href="tour-ramayana-ravana-heritage-trail.html">
+      <div class="catalog-card__image"><img src="assets/itinerary-covers/ramayana-ravana-heritage-trail.webp" alt="Colourful sculpted Hindu temple towers under a blue sky" class="iti-cover-photo" style="--cover-position:50% 51%" width="941" height="1672" loading="lazy" decoding="async"/><span>8 days · 7 nights</span></div>
+      <div class="catalog-card__body"><div class="iti-card-label">Ramayana heritage</div><h3>Ramayana &amp; Ravana Heritage Trail</h3><p>Follow sacred landmarks linked to Ramayana traditions and local beliefs from Chilaw to Kataragama.</p><span class="text-cta">View itinerary <span aria-hidden="true">↗</span></span></div>
+    </a><a class="catalog-card iti-catalog-card" data-category="family" href="tour-sri-lanka-indian-family-culture-holiday.html">
+      <div class="catalog-card__image"><img src="assets/itinerary-covers/sri-lanka-indian-family-culture-holiday.webp" alt="A traveller on a boat amid lotus flowers at sunset" class="iti-cover-photo" style="--cover-position:50% 46%" width="1582" height="2048" loading="lazy" decoding="async"/><span>6 days · 5 nights</span></div>
+      <div class="catalog-card__body"><div class="iti-card-label">Family &amp; culture</div><h3>Sri Lanka Indian Family &amp; Culture Holiday</h3><p>A leisure-first private holiday for Indian families, with city sights, tea country and beach time.</p><span class="text-cta">View itinerary <span aria-hidden="true">↗</span></span></div>
     </a></div>
   </div>
-</section>
-<section class="section">
+</section><section class="section">
   <div class="container taxonomy">
     <div class="taxonomy__intro"><div class="eyebrow reveal">Full catalogue</div><h2 class="section-title reveal">More ways to<br><em>see the island.</em></h2></div>
     <div class="taxonomy__list reveal">
@@ -141,6 +126,7 @@
   </div>
 </section>
 <section class="cta-section"><div class="container cta-card reveal"><div><span class="eyebrow">Nothing fixed</span><h2>Use a tour as a starting point,<br><em>not a rulebook.</em></h2></div><div><p>Every suggested journey can be adjusted or recreated from scratch.</p><a class="button button--gold" href="plan-my-trip.html">Plan my own tour ↗</a></div></div></section>
+<section class="iti-credits" id="photo-credits"><div class="container"><details><summary>Destination photo credits</summary><p>The 13 itinerary cover photographs were supplied by Tabroban Tours. Additional route-gallery photographs may be cropped to fit the display frame and retain their respective licences.</p><ul><li><strong>Colombo skyline</strong> — <a href="https://commons.wikimedia.org/wiki/File:Colombo_skyline_2024.jpg" target="_blank" rel="noopener">T Chamika / Wikimedia Commons</a> · <a href="https://creativecommons.org/publicdomain/zero/1.0/" target="_blank" rel="noopener">CC0 1.0</a></li><li><strong>Galle Fort lighthouse</strong> — <a href="https://commons.wikimedia.org/wiki/File:Galle_Fort_Light_House.jpg" target="_blank" rel="noopener">Nipuna Gamage / Wikimedia Commons</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a></li><li><strong>Seetha Amman Temple</strong> — <a href="https://commons.wikimedia.org/wiki/File:Seetha_amman_temple-12-seetha_eliya-nuwara_eliya-Sri_Lanka.jpg" target="_blank" rel="noopener">Yercaud-elango / Wikimedia Commons</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a></li><li><strong>Kandy Lake and Temple of the Tooth</strong> — <a href="https://commons.wikimedia.org/wiki/File:Kandy_Lake_-_Temple_of_the_Tooth.jpg" target="_blank" rel="noopener">Dan arndt / Wikimedia Commons</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a></li><li><strong>Sigiriya Rock Fortress</strong> — <a href="https://commons.wikimedia.org/wiki/File:Sigiriya_Rock_Fortress.jpg" target="_blank" rel="noopener">Satheesha J. / Wikimedia Commons</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a></li><li><strong>Nine Arch Bridge, Ella</strong> — <a href="https://commons.wikimedia.org/wiki/File:Nine_Arch_Bridge_in_Ella.jpg" target="_blank" rel="noopener">Dilshan255 / Wikimedia Commons</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a></li><li><strong>Unawatuna Beach</strong> — <a href="https://commons.wikimedia.org/wiki/File:The_Turquoise_Beach_-_Unawatuna.jpg" target="_blank" rel="noopener">Leesha.S / Wikimedia Commons</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a></li><li><strong>Wild elephant in Yala</strong> — <a href="https://commons.wikimedia.org/wiki/File:Sri_Lankan_Elephant_in_Yala.jpg" target="_blank" rel="noopener">Chamal N / Wikimedia Commons</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a></li><li><strong>Tangalle Beach</strong> — <a href="https://commons.wikimedia.org/wiki/File:TangalleBeach.JPG" target="_blank" rel="noopener">Shaakunthala / Wikimedia Commons</a> · <a href="https://creativecommons.org/licenses/by-sa/3.0/" target="_blank" rel="noopener">CC BY-SA 3.0</a></li><li><strong>Gal Vihara, Polonnaruwa</strong> — <a href="https://commons.wikimedia.org/wiki/File:Gal_Vihara_Polonnaruwa.jpg" target="_blank" rel="noopener">Philip Nalangan / Wikimedia Commons</a> · <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a></li><li><strong>Bentota Beach</strong> — <a href="https://commons.wikimedia.org/wiki/File:Sri_Lanka,_Bentota,_beach_(1).JPG" target="_blank" rel="noopener">Vincent van Zeijst / Wikimedia Commons</a> · <a href="https://creativecommons.org/licenses/by-sa/3.0/" target="_blank" rel="noopener">CC BY-SA 3.0</a></li><li><strong>Ruwanwelisaya, Anuradhapura</strong> — <a href="https://commons.wikimedia.org/wiki/File:Ruwanwelisaya_Stupa_Anuradhapura.jpg" target="_blank" rel="noopener">Philip Nalangan / Wikimedia Commons</a> · <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a></li><li><strong>Sinharaja rainforest</strong> — <a href="https://commons.wikimedia.org/wiki/File:View_of_Sinharaja_rainforest.jpg" target="_blank" rel="noopener">Chamath Gunasekera / Wikimedia Commons</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a></li><li><strong>Misty tea plantations in Ella</strong> — Photo: supplied by Tabroban Tours</li><li><strong>A romantic moment in the hill country</strong> — Photo: supplied by Tabroban Tours</li></ul></details></div></section>
 </main>
   
     <footer class="footer">
